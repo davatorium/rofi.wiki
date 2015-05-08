@@ -5,7 +5,7 @@ What is dmenu?
 * input can be arbitrary and will be shown on stdout the same way as regular entries.
 
 rofi extends standard dmenu behavior in the following ways:
-* it's possible to force a selected item. Entries that are not part of stdin are ignored
+* it's possible to force output to match stdin. Entries that are not part of stdin are ignored
 * each line can have multiple actions, depending on the key that was pressed. rofi will return a different exit code on each key (default: Alt-{1-9} > exit codes 10-18)
 * filtering is case insensitive by default.
 * entries can be colored line by line
