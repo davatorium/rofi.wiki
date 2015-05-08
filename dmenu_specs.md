@@ -15,3 +15,5 @@
 
 ####Proposed extended features:
 * allow to separate input into a visible output and a hidden string, which matches output.
+* allow to output all filtered results to stdout
+* mark lines to be printed on stdout
