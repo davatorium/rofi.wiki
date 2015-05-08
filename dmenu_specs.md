@@ -9,7 +9,7 @@ rofi extends standard dmenu behavior in the following ways:
 * each line can have multiple actions, depending on the key that was pressed. rofi will return a different exit code on each key (default: Alt-{1-9} > exit codes 10-18)
 * filtering is case insensitive by default.
 * entries can be colored line by line
-* chosen line can be saved. This will output the line number instead of text in line
+* chosen linenumber can be printed instead of line content. If line was not part of stdin, output is empty
 * rofi can select a certain line number on startup.
 
 Proposed extended features:
