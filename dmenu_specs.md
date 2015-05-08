@@ -11,3 +11,6 @@ rofi extends standard dmenu behavior in the following ways:
 * entries can be colored line by line
 * chosen line can be saved. This will output the line number instead of text in line
 * rofi can select a certain line number on startup.
+
+Proposed extended features:
+* allow to separate input into a visible output and a hidden string, which matches output.
