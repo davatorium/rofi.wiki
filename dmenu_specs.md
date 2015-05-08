@@ -1,7 +1,7 @@
 What is dmenu?
 
-* dmenu reads stdin and displays each line as a selectable entry. Confirming the selection will output that line to stdout.
-* dmenu also has a input line, where the list can be filtered.
+* dmenu reads stdin, it splits the input based on a separator (newline character) and displays each item as a selectable entry. Confirming the selection will output that item to stdout.
+* dmenu also has a input textbox, that is used to filter the input list.
 * non-listed entries can be typed and will be shown on stdout the same way as regular entries.
 
 rofi extends standard dmenu behavior in the following ways:
