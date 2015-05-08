@@ -10,7 +10,7 @@
 * filtering is case insensitive by default.
 * entries can be colored line by line, it's possible to color ranges and single lines. (x-y and x,y,z)
 * chosen linenumber can be printed instead of line content. If line was not part of stdin, output is empty
-  * **Maybe rofi should allow to include both line number and string**
+  * **Maybe rofi should allow to include both line number and string (-i --include-line > 12 | line of text)**
 * rofi can select a certain line number on startup.
 
 ####Proposed extended features:
