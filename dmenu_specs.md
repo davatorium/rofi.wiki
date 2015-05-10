@@ -9,8 +9,7 @@
 * each line can have multiple actions, depending on the key that was pressed. rofi will return a different exit code on each key (default: Alt-{1-9} > exit codes 10-18)
 * filtering is case insensitive by default.
 * entries can be colored line by line, it's possible to color ranges and single lines. (x-y and x,y,z)
-* chosen linenumber can be printed instead of line content. If line was not part of stdin, output is empty
-  * **Maybe rofi should allow to include both line number and string (-i --include-line > 12 | line of text)**
+* chosen linenumber can be printed instead of line content. If line was not part of stdin, output is empty. With -format option it's possible to show both, line and string. (-format i:s)
 * rofi can select a certain line number on startup.
 
 ####Proposed extended features:
