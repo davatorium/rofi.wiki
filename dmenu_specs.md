@@ -10,8 +10,8 @@
 * filtering is case insensitive by default.
 * entries can be colored line by line, it's possible to color ranges and single lines. (x-y and x,y,z)
 * formatting of stdout with -format parameter
-** `-format n` will show line number
-** `-format s` will show line content
+** `-format n` will show line number  
+** `-format s` will show line content  
 ** `-format n:s` will show both, separated by ":"
 * rofi can select a certain line number on startup.
 
