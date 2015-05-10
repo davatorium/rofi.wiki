@@ -12,6 +12,7 @@
 * formatting of stdout with -format parameter
  * `-format i` will show line number  
  * `-format s` will show line content  
+ * `-format e` will show the line content, shell quoted.
  * `-format i:s` will show both, separated by ":"
 * rofi can select a certain line number on startup.
 
