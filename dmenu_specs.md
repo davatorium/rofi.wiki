@@ -12,7 +12,7 @@
 * formatting of stdout with -format parameter
  * `-format n` will show line number  
  * `-format s` will show line content  
-** `-format n:s` will show both, separated by ":"
+ * `-format n:s` will show both, separated by ":"
 * rofi can select a certain line number on startup.
 
 ####Proposed extended features:
