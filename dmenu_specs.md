@@ -13,8 +13,11 @@
  * `-format i` will show line number  
  * `-format s` will show line content  
  * `-format e` will show the line content, shell quoted.
+ * `-format f` will show last used filter
+ * `-format F` will show last used filter, shell quoted
  * `-format i:s` will show both, separated by ":"
 * rofi can select a certain line number on startup.
+* rofi can filter the list with command line arguments
 
 ####Proposed extended features:
 * allow to separate input into a visible output and a hidden string, which matches output.
