@@ -10,12 +10,13 @@
 * filtering is case insensitive by default.
 * entries can be colored line by line, it's possible to color ranges and single lines. (x-y and x,y,z)
 * formatting of stdout with -format parameter
- * `-format i` will show line number  
+ * `-format i` will show line number, starting at 0
  * `-format s` will show line content  
  * `-format e` will show the line content, shell quoted.
  * `-format f` will show last used filter
  * `-format F` will show last used filter, shell quoted
- * `-format i:s` will show both, separated by ":"
+#### Example: `echo -e "foo\nbar" | rofi -dmenu -format i:s`
+1:bar
 * rofi can select a certain line number on startup.
 * rofi can filter the list with command line arguments
 
