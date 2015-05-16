@@ -15,7 +15,7 @@
  * `-format e` will show the line content, shell quoted.
  * `-format f` will show last used filter
  * `-format F` will show last used filter, shell quoted
-### Example: `echo -e "foo\nbar" | rofi -dmenu -format i:s`
+####Example: `echo -e "foo\nbar" | rofi -dmenu -format i:s`
 1:bar
 * rofi can select a certain line number on startup.
 * rofi can filter the list with command line arguments
