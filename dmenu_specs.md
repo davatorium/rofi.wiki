@@ -18,7 +18,7 @@
 
 #####Example:
 ```
-`echo -e "foo\nbar" | rofi -dmenu -format i:s`
+echo -e "foo\nbar" | rofi -dmenu -format i:s
 1:bar
 ```
 
