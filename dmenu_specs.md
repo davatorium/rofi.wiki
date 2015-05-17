@@ -23,7 +23,7 @@ echo -e "foo\nbar" | rofi -dmenu -format i:s
 ```
 
 * rofi can select a certain line number on startup.
-* rofi can filter the list with command line arguments
+* rofi can filter the list with the -filter argument. This will basically put text into input bar and filter the list accordingly
 
 ####Proposed extended features:
 * allow to separate input into a visible output and a hidden string, which matches output.
