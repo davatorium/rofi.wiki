@@ -8,6 +8,8 @@
 * it's possible to force output to match stdin. Entries that are not part of stdin are ignored
 * each line can have multiple actions, depending on the key that was pressed. rofi will return a different exit code on each key (default: Alt-{1-9} > exit codes 10-18)
 * filtering is case insensitive by default.
+* rofi can select a certain line number on startup.
+* rofi can filter the list with the `-filter` argument. This will basically put text into input bar and filter the list accordingly
 * entries can be colored line by line, it's possible to color ranges and single lines. (x-y and x,y,z)
 * formatting of stdout with -format parameter
  * `-format i` will show line number, starting at 0
@@ -21,9 +23,6 @@
 echo -e "foo\nbar" | rofi -dmenu -format i:s
 1:bar
 ```
-
-* rofi can select a certain line number on startup.
-* rofi can filter the list with the `-filter` argument. This will basically put text into input bar and filter the list accordingly
 
 ####Proposed extended features:
 * allow to separate input into a visible output and a hidden string, which matches output.
