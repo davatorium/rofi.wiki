@@ -2,6 +2,7 @@
 
 When using custom keymaps with custom modifier keys, rofi will not be able to use these modifiers.
 The following writeup was done by [mardukbp](https://github.com/mardukbp)
+Relevant bug report: #307
 
 #### xmodmap
 
