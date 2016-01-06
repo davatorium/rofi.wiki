@@ -5,4 +5,4 @@ Welcome to the rofi wiki!
 # F.A.Q.
 
 * [[ Custom Keymaps | Custom-Keymaps]]
-* [[ Show aliases in run menu | https://github.com/DaveDavenport/rofi/wiki/Custom-Keymaps ]]
+* [Show aliases in run menu](https://github.com/DaveDavenport/rofi/wiki/Custom-Keymaps)
