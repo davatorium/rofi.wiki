@@ -1,6 +1,6 @@
 Welcome to the rofi wiki!
 
-[[ README First when filing issue | ISSUECOC ]]
+[[ README First when creating an issue | ISSUECOC ]]
 
 
 
