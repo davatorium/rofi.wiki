@@ -1,6 +1,11 @@
 Welcome to the rofi wiki!
 
-[[dmenu Specs|dmenu_specs]]
+[[ README First when filing issue | ISSUECOC ]]
+
+
+
+# Others
+* [[dmenu Specs|dmenu_specs]]
 
 # F.A.Q.
 * [[ Position Window | WindowPosition ]]
