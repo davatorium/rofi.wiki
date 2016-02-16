@@ -20,6 +20,13 @@ To set the window in the upper right corner at 200 pixels from the top and the l
  * `xoffset` to 200
  * `yoffset` to 200
 
+## Monitor
+
+Using the `-m` option you can place rofi on a certain monitor, window:
+
+* `m` > 0
+
+
 ## Examples
 
 ### Center window
