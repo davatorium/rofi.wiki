@@ -14,7 +14,7 @@ When reporting bugs include the following information:
 * Steps to reproduce.
 * What behaviour you see.
 * What behaviour you expect to see.
-* have a proper title for others to search for.
+* A proper title for others to search for.
 * Be exact.
 
 The issue tracker is not for:
