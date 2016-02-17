@@ -5,6 +5,7 @@ When reporting bugs keep in mind that the people working on it do this unpaid, i
 Before creating an issue:
 
 * Update to the latest version. Check if problem still exists.
+* Check existing bug reports, see if it is already reported.
 * Read the documentation. Make sure the behaviour you are seeing is a bug.
 
 When reporting bugs include the following information:
