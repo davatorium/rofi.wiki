@@ -25,8 +25,8 @@ To set the window in the upper right corner at 200 pixels from the top and the l
 Using the `-m` option you can place rofi on a certain monitor, window:
 
 * `m` >= 0: Monitor to display on
-* `m` >= -1: Display on active monitor
-* `m` >= -2: Position on active window
+* `m` == -1: Display on active monitor
+* `m` == -2: Position on active window
 
 
 ## Examples
