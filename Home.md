@@ -1,6 +1,6 @@
 Welcome to the rofi wiki!
 
-[[ README First when creating an issue | ISSUECOC ]]
+[ README First when creating an issue] (https://github.com/DaveDavenport/rofi/blob/master/.github/CONTRIBUTING.md)
 
 
 
