@@ -27,6 +27,7 @@ Using the `-m` option you can place rofi on a certain monitor, window:
 * `m` >= 0: Monitor to display on
 * `m` == -1: Display on active monitor
 * `m` == -2: Position on active window
+* `m` == -3: Positioned at mouse cursor
 
 
 ## Examples
