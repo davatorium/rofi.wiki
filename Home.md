@@ -5,10 +5,10 @@ Welcome to the rofi wiki!
 
 
 # Others
-* [[dmenu Specs|dmenu_specs]]
+* [dmenu Specs](../dmenu_specs)
 
 # F.A.Q.
-* [[ Position rofi on screen | WindowPosition ]]
-* [[ Custom Keymaps | Custom-Keymaps]]
+* [Position rofi on screen](../WindowPosition)
+* [Custom Keymaps](../Custom-Keymaps)
 * [Show aliases in run menu](https://github.com/DaveDavenport/rofi/issues/97)
-* [[ xkbcommon: ERROR: couldn't find a Compose file for locale <code>&lt;your locale></code> | xkbcommon-compose ]]
+* [xkbcommon: ERROR: couldn't find a Compose file for locale `<your locale>`](../xkbcommon#compose)
