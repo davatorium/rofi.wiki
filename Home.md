@@ -11,3 +11,4 @@ Welcome to the rofi wiki!
 * [[ Position rofi on screen | WindowPosition ]]
 * [[ Custom Keymaps | Custom-Keymaps]]
 * [Show aliases in run menu](https://github.com/DaveDavenport/rofi/issues/97)
+* [[ xkbcommon: ERROR: couldn't find a Compose file for locale `<your locale>` | xkbcommon-compose ]]
