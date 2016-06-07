@@ -12,3 +12,4 @@ Welcome to the rofi wiki!
 * [Custom Keymaps](Custom-Keymaps)
 * [Show aliases in run menu](../issues/97)
 * [xkbcommon: ERROR: couldn't find a Compose file for locale `<your locale>`](xkbcommon#compose)
+* [Using Rofi with Fish Shell](Using-Rofi-with-Fish-Shell)
