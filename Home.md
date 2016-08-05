@@ -13,3 +13,8 @@ Welcome to the rofi wiki!
 * [Show aliases in run menu](../issues/97)
 * [xkbcommon: ERROR: couldn't find a Compose file for locale `<your locale>`](xkbcommon#compose)
 * [Using Rofi with Fish Shell](Using-Rofi-with-Fish-Shell)
+* Use **rofi** to get arbitrary user input
+
+  ```bash
+bla=$(rofi -dmenu -input /dev/null -prompt "Enter Text > ")
+```
