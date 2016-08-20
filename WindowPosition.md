@@ -23,11 +23,19 @@ To set the window in the upper right corner at 200 pixels from the top and the l
 ## Monitor
 
 Using the `-m` option you can place rofi on a certain monitor, window:
-
-* `m` >= 0: Monitor to display on
-* `m` == -1: Display on active monitor
-* `m` == -2: Position on active window
-* `m` == -3: Positioned at mouse cursor
+As input it accepts: *primary* (if primary output is set), the *xrandr* output name or integer number (in order of
+detection).  Negative numbers are handled differently:                                                            
+                                                                                                                  
+ *  **-1**: the currently focused monitor.                                                                        
+ *  **-2**: the currently focused window (i.e. rofi will be displayed on top of the focused window).              
+ *  **-3**: Position at mouse (overrides the location setting to get normal context menu                          
+    behaviour.)                                                                                                   
+ *  **-4**: the monitor with the focused window.                                                                  
+ *  **-5**: the monitor that shows the mouse pointer.                                                             
+                                                                                                                  
+    Default: *-5*                                                                                                 
+                                                                                                                  
+See `rofi -h` output for the detected monitors, their position and size.                                          
 
 
 ## Examples
