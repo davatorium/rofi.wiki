@@ -13,6 +13,7 @@ Welcome to the rofi wiki!
 * [Show aliases in run menu](../issues/97)
 * [xkbcommon: ERROR: couldn't find a Compose file for locale `<your locale>`](xkbcommon-FAQ#compose)
 * [Using Rofi with Fish Shell](Using-Rofi-with-Fish-Shell)
+* [Using rofi with compton](Compton)
 * [Wayland support?](Wayland)
 * Use **rofi** to get arbitrary user input
 
