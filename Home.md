@@ -6,7 +6,7 @@ Welcome to the rofi wiki!
 
 # Others
 * [dmenu Specs](dmenu_specs)
-* [debugging rofi](debugging_rofi)
+* [debugging rofi](Debugging Rofi)
 
 # F.A.Q.
 * [Position rofi on screen](WindowPosition)
