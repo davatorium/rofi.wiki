@@ -1,3 +1,28 @@
+
+
+## Creating a backtrace.
+
+First make sure you compile **rofi** with debug symbols:
+```bash
+make CFLAGS="-O0 -g3" clean rofi
+```
+
+Getting a backtrace using GDB is not very handy. Because if rofi get stuck, it grabs keyboard and
+mouse. So if it crashes in GDB you are stuck.
+The best way to go is to enable core file. (ulimit -c unlimited in bash) then make rofi crash. You
+can then load the core in GDB.
+
+```
+gdb rofi core
+```
+
+Then type inside gdb:
+
+```
+thread apply all bt
+```
+The output trace is useful when reporting crashes.
+
 ## Timing traces
 
 To get timing traces from **rofi**, we can compile it with the `--enable-timings` flag.
