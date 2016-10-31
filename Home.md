@@ -1,5 +1,8 @@
 Welcome to the rofi wiki!
 
+![Logo](../blob/master/data/logo.png)
+
+
 # Documentation
 
 * [Getting Started](getting-started)
