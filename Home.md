@@ -1,6 +1,5 @@
-Welcome to the rofi wiki!
-
-![Logo](../blob/master/data/logo.png)
+![Logo](https://github.com/DaveDavenport/rofi/blob/master/data/logo.png)
+# Welcome to the rofi wiki!
 
 
 # Documentation
