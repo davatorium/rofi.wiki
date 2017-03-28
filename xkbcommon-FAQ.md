@@ -18,7 +18,7 @@ Related issues: [#400](../issues/400)
 
 ## Supported keymap files features
 
-Some keymaps are using features that used to exist in X11 XKB, but were removed in xkbcommon. You can find a complete list [here].
+Some keymaps are using features that used to exist in X11 XKB, but were removed in xkbcommon. You can find a complete list [here](https://xkbcommon.org/doc/current/md_doc_compat.html).
 
 These features are often not necessary and mostly used in customized or variants keymaps.
 
