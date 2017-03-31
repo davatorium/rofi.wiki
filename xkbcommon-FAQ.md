@@ -1,6 +1,10 @@
 This page will list frequent questions and errors related to xkbcommon
 
 
+# My distribution only has an ancient version!
+
+In this case, you’re most likely on Debian or Ubuntu. We advise you to use the [repository maintained](http://debian.sur5r.net/i3) for the [i3 window manager](https://i3wm.org/docs/repositories.html), which contains a recent libxkbcommon.
+
 # Compose
 
 ## xkbcommon: ERROR: couldn't find a Compose file for locale `<your locale>`
