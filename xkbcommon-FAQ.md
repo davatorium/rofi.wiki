@@ -3,7 +3,10 @@ This page will list frequent questions and errors related to xkbcommon
 
 # My distribution only has an ancient version!
 
-In this case, you’re most likely on Debian or Ubuntu. We advise you to use the [repository maintained](http://debian.sur5r.net/i3) for the [i3 window manager](https://i3wm.org/docs/repositories.html), which contains a recent libxkbcommon.
+In this case, you’re most likely on Debian or Ubuntu. You have several options to fix that:
+- Use backports if the version is new enough.
+- Build libxkbcommon by hand (not that complicated) but *with a few configure switches*: `./configure --with-x-locale-root=/usr/data/X11/locale --with-xkb-config-root=/usr/share/X11/xkb` (or whatever correct prefix your system uses). This will make sure libxkbcommon knows where to look for files.
+- Use the [repository maintained](http://debian.sur5r.net/i3) for the [i3 window manager](https://i3wm.org/docs/repositories.html), which contains a recent libxkbcommon.
 
 # Compose
 
