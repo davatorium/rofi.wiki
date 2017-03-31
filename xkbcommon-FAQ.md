@@ -5,14 +5,20 @@ This page will list frequent questions and errors related to xkbcommon
 
 ## xkbcommon: ERROR: couldn't find a Compose file for locale `<your locale>`
 
-If you see that in rofi’s output, it is quite likely that your locale is wrong, or at least not perfect.
+If you see that in rofi’s output, here are the possible reasons and their solution:
 
-To find a Compose file, xkbcommon looks at the `/usr/share/X11/locale/compose.dir` file, which contains a fixed list of locales, and at `/usr/share/X11/locale/<your locale>/Compose` directly; it expects a perfectly-spelled locale to work.
+### Your installed libxkbcommon use a different prefix than your Compose file package
+If you built libxkbcommon yourself, you will have to rebuild it but with `./configure --prefix=/usr/` (or whatever correct prefix your system uses).
+If you used a custom repository, please contact the owner so they fixes their package.
 
-Wrong example: `en_US.utf8`  
-Good example: `en_US.UTF-8`
+### Use use an unknown locale
+Just check for the best locale in `/usr/share/X11/locale/compose.dir`, then use it.
 
-Related issues: [#400](../issues/400)
+### You use an unknown alias
+Just check for variants of your locale in `/usr/share/X11/locale/compose.dir` and `/usr/share/X11/locale/locale.alias`, then use it.
+Example: `en_US.utf8` might not exist, try `en_US.UTF-8`.
+
+Related issues: [#400](../issues/400) [#582](../issues/582)
 
 # Keymaps
 
