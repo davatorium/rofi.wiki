@@ -5,7 +5,7 @@ This page will list frequent questions and errors related to xkbcommon
 
 In this case, you’re most likely on Debian or Ubuntu. You have several options to fix that:
 - Use backports if the version is new enough.
-- Build libxkbcommon by hand (not that complicated) but *with a few configure switches*: `./configure --with-x-locale-root=/usr/data/X11/locale --with-xkb-config-root=/usr/share/X11/xkb` (or whatever correct prefix your system uses). This will make sure libxkbcommon knows where to look for files.
+- Build libxkbcommon by hand (not that complicated) but *with a few configure switches*: `./configure --with-x-locale-root=/usr/share/data/X11/locale --with-xkb-config-root=/usr/share/X11/xkb` (or whatever correct prefix your system uses). This will make sure libxkbcommon knows where to look for files.
 - Use the [repository maintained](http://debian.sur5r.net/i3) for the [i3 window manager](https://i3wm.org/docs/repositories.html), which contains a recent libxkbcommon.
 
 # Compose
@@ -15,7 +15,7 @@ In this case, you’re most likely on Debian or Ubuntu. You have several options
 If you see that in rofi’s output, here are the possible reasons and their solution:
 
 ### Your installed libxkbcommon use a different prefix than your Compose file package
-If you built libxkbcommon yourself, you will have to rebuild it but with `./configure --with-x-locale-root=/usr/data/X11/locale --with-xkb-config-root=/usr/share/X11/xkb` (or whatever correct prefix your system uses).
+If you built libxkbcommon yourself, you will have to rebuild it but with `./configure --with-x-locale-root=/usr/share/data/X11/locale --with-xkb-config-root=/usr/share/X11/xkb` (or whatever correct prefix your system uses).
 If you used a custom repository, please contact the owner so they fixes their package.
 
 ### Use use an unknown locale
