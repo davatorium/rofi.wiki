@@ -8,7 +8,7 @@
 * [Debugging](Debugging Rofi)
 * [Creating an issue](../blob/master/.github/CONTRIBUTING.md)
 * [F.A.Q.](Frequently-Asked-Questions)
-* [FORUM](https://forum.qtools.org/)
+* [FORUM](https://reddit.com/r/qtools/)
 
 # Developer Information
 
