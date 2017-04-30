@@ -1,8 +1,38 @@
 # Will rofi ever support Wayland?
 
-**TL;DR**: Maybe.
-
+Hopefully, yes.
 “Wayland support” is a quite vague notion, and it is not only to rofi to make all the work.
+
+## The protocol
+
+For rofi to work on Wayland, we need a way for it to communicate its special behaviour needs. This is done via a specific Wayland protocol.
+[One possible protocol](https://github.com/wayland-wall/wayland-wall/tree/master/unstable/launcher-menu) is part of [Wayland Wall](https://github.com/wayland-wall/wayland-wall).
+
+Additionally, we need a protocol to list client surfaces, there is [one for that too](https://github.com/wayland-wall/wayland-wall/tree/master/unstable/window-switcher).
+
+## rofi
+
+rofi supports this protocol in the [`wip/wayland` branch](https://github.com/DaveDavenport/rofi/tree/wip/wayland).
+This version is a rewrite of the backend part. This means features were removed, others got added back, but not everything works for now.
+
+## Compositors
+
+However, rofi alone supporting this protocol will have no effect. The protocol needs to be supported in the compositors too.
+The Wayland Wall effort tries to have compositors implementations too.
+
+### Weston and libweston-based compositors
+For compositors based on libweston, there are a [set of plugins](https://github.com/wayland-wall/weston-wall#weston-wall) to support Wayland Wall protocols, specifically one for the [`launcher-menu`](https://github.com/wayland-wall/weston-wall/blob/master/src/launcher-menu.c) protocol. There is also a bare version of [the `window-switcher` protocol](https://github.com/wayland-wall/weston-wall/blob/master/src/window-switcher.c), but it doesn’t support workspaces (since it is a generic plugin).
+
+### Sway and WLC-based compositors
+For compositors using WLC, there is [another Wall project](https://github.com/wayland-wall/orbment-wall#orbment-wall). However, there is no easy way to hook into WLC in addition to the compositor, so direct support is needed.
+For Orbment, plugins are provided.
+
+Since not every developer of WLC-based compositors are willing to support Wayland Wall protocols, there is an `LD_PRELOAD` [injector](https://github.com/wayland-wall/orbment-wall#injector) that is usable. Use with care.
+
+
+
+---
+# Historical information
 
 ## Xwayland
 
