@@ -5,6 +5,7 @@
 * [Using Rofi with Fish Shell](Using-Rofi-with-Fish-Shell)
 * [Using rofi with compton](Using-rofi-with-compton)
 * [Wayland support?](Wayland)
+* [Can't tab backwards with Shift+Tab](../issues/594)
 * Use **rofi** to get arbitrary user input
 `bla=$(rofi -dmenu -input /dev/null -prompt "Enter Text > ")`
 * **rofi** gives the following message: `Mode keys not enabled. Please add it to the list of enabled modi: combi,drun`
