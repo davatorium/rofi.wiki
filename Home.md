@@ -16,6 +16,8 @@
 * [Creating a Pull request](Creating-a-pull-request)
 
 # Others
+
+* [User scripts](User-scripts)
 * [dmenu Specs](dmenu_specs)
 
 # F.A.Q.
