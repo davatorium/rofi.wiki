@@ -1,0 +1,31 @@
+Have you made a script? Add it to this page in alphabetical order, together with a very short description and a link to where one can read more and download it.
+
+
+## Important note before using
+
+All of the scripts on this page are submitted by users. It's up to you to read the source before actually using them.
+
+
+
+| Script name            | Description | Link |
+| ---------------------- | ----------- | ---- |
+| Bookmarks              | Minimal bookmark manager | [Link](https://github.com/joajfreitas/bookmarks) |
+| books-search.sh        | Search your book collection | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
+| buku_run               | Frontend for buku bookmarks manager | [Link](https://github.com/carnager/buku_run) |
+| clerk                  | mpd client | [Link](https://github.com/carnager/clerk) |
+| dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
+| Emoji-Picker           | A simple emoji picker | [Link](https://github.com/fdw/rofimoji) |
+| github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
+| i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
+| menu-calc              | A calculator | [Link](https://github.com/sumnerevans/menu-calc) |
+| monitor_layout.sh      | Switch monitor layout | [Link](https://github.com/carnager/rofi-scripts) |
+| nmcli_rofi             | A rip of nmcli_dmenu | [Link](https://github.com/drPytho/nmcli_rofi) |
+| rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
+| Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
+| rofi-lpass             | Copy passwords from your Lastpass vault | [Link](https://github.com/Mange/rofi-lpass) |
+| rofi-mpc               | Fast graphical Rofi-Interface for contolling MPD | [Link](https://github.com/Marco98/rofi-mpc) |
+| rofi-mpd               | Interact with the music play daemon | [Link](https://github.com/fikriomar16/rofi-mpd) |
+| rofi-pass              | Handle Simple Password Store | [Link](https://github.com/carnager/rofi-pass) |
+| rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
+| teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
+| web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
