@@ -4,6 +4,7 @@
 # Documentation
 
 * [Getting Started](getting-started)
+* [Themes](themes)
 * [Manpage](rofi-manpage)
 * [Debugging](Debugging-Rofi)
 * [Creating an issue](../blob/master/.github/CONTRIBUTING.md)
