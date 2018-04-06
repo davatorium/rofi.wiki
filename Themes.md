@@ -25,3 +25,21 @@ Running rofi with a custom theme file `~/.config/rofi/mytheme.rasi`.
 rofi -show run -theme mytheme
 ```
 
+## Icons
+
+Icon themes must be located in `~/.local/share/icons/` or `~/.icons/`.
+
+Set icons via rofi commands:
+
+```
+rofi -show run -show-icons -drun-icon-theme MY_ICON_THEME
+```
+
+Set icons via .rasi:
+
+```
+configuration {
+    show-icons: true;
+    drun-icon-theme: "MY_ICON_THEME";
+}
+```
