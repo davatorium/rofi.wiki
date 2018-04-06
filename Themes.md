@@ -12,7 +12,7 @@ rofi -dump-config > ~/.config/rofi/config.rasi
 
 This creates a file called `config.rasi` in the `~/.config/rofi/` folder. You can modify this file to set configuration settings and modify themes. `config.rasi` is the file rofi looks to by default.
 
-## Overriding the default .rasi file with a custom theme
+## Overriding the default config.rasi file with a custom .rasi file
 
 If you have your own custom theme other than what's defined in `config.rasi` you can use the `-theme {name}` flag when running rofi. The {name} handed to the themes folder is the name of the `.rasi` file in `~/.config/rofi/` that you want to use instead.
 
