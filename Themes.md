@@ -19,7 +19,8 @@ This creates a file called `config.rasi` in the `~/.config/rofi/` folder. You ca
 If you have your own custom theme other than what's defined in `config.rasi` you can use the `-theme {name}` flag when running rofi. The {name} handed to the themes folder is the name of the `.rasi` file in `~/.config/rofi/` that you want to use instead.
 
 Example: 
-A theme in `~/.config/rofi/mytheme.rasi`. 
+
+Running rofi with a custom theme file `~/.config/rofi/mytheme.rasi`. 
 ```
 rofi -show run -theme mytheme
 ```
