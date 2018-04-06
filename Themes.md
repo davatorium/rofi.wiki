@@ -20,17 +20,17 @@ Example:
 
 Running rofi with a custom theme file `~/.config/rofi/mytheme.rasi`. 
 ```
-rofi -show run -theme mytheme
+rofi -show drun -theme mytheme
 ```
 
 ## Icons
 
-Icon themes must be located in `~/.local/share/icons/` or `~/.icons/`.
+Icon themes must be located in `~/.local/share/icons/` or `~/.icons/`. Also `-drun` needs to be used instead of `-run`.
 
 Set icons via rofi commands:
 
 ```
-rofi -show run -show-icons -drun-icon-theme MY_ICON_THEME
+rofi -show drun -show-icons -drun-icon-theme MY_ICON_THEME
 ```
 
 Set icons via .rasi:
