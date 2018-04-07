@@ -23,6 +23,17 @@ Running rofi with a custom theme file `~/.config/rofi/mytheme.rasi`.
 rofi -show drun -theme mytheme
 ```
 
+Example:
+
+Reference the theme by name in your `config.rasi`.
+```
+configuration {
+...
+theme: "mytheme";
+...
+}
+```
+
 ## Icons
 
 Icon themes must be located in `~/.local/share/icons/` or `~/.icons/`. Also `-drun` needs to be used instead of `-run`.
