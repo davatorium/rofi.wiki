@@ -1,1 +1,0 @@
-![Logo](https://github.com/DaveDavenport/rofi/blob/master/data/logo.png)
