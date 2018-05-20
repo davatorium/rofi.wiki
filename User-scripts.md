@@ -20,7 +20,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | menu-calc              | A calculator | [Link](https://github.com/sumnerevans/menu-calc) |
 | monitor_layout.sh      | Switch monitor layout | [Link](https://github.com/carnager/rofi-scripts) |
 | nmcli_rofi             | A rip of nmcli_dmenu | [Link](https://github.com/drPytho/nmcli_rofi) |
-| rofi-blezz             | A plugin for rofi that emulates [blezz](https://github.com/Blezzing/blezz) behaviour [Link](https://gitcrate.org/qtools/rofi-blezz) |
+| rofi-blezz             | A plugin for rofi that emulates [blezz](https://github.com/Blezzing/blezz) behaviour | [Link](https://gitcrate.org/qtools/rofi-blezz) |
 | rofi-calc              | an interface to qalc calculator | [Link](https://github.com/svenstaro/rofi-calc) |
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
