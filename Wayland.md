@@ -14,6 +14,7 @@ Additionally, we need a protocol to list client surfaces, there is [one for that
 
 rofi supports this protocol in the [`wip/wayland` branch](https://github.com/DaveDavenport/rofi/tree/wip/wayland).
 This version is a rewrite of the backend part. This means features were removed, others got added back, but not everything works for now.
+**_This branch is outdated. A lot of changed happened on rofi since then, and there is no immediate plan to update it._**
 
 ## Compositors
 
