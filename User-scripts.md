@@ -31,3 +31,4 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
+| rofi-wal-theme-switcher          | Script for choosing background images for theme generation with [pywal](https://github.com/dylanaraps/pywal) | [Link](https://github.com/ilsenatorov/useful-scripts/blob/master/rofi-wal-theme-switcher.sh) |
