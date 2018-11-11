@@ -13,7 +13,7 @@
 
 # Developer Information
 
-* [Using rofi in scripts](Rofi-Dmenu-guide)
+* ~[Using rofi in scripts](Rofi-Dmenu-guide)~
 * [Creating a Pull request](Creating-a-pull-request)
 
 # Others
