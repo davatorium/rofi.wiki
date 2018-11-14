@@ -17,6 +17,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | Emoji-Picker           | A simple emoji picker | [Link](https://github.com/fdw/rofimoji) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
+| Kaomoji Rofi           | A simple kaomoji picker | [Link](https://gitlab.com/ceda_ei/kaomoji-rofi) |
 | menu-calc              | A calculator | [Link](https://github.com/sumnerevans/menu-calc) |
 | monitor_layout.sh      | Switch monitor layout | [Link](https://github.com/carnager/rofi-scripts) |
 | nmcli_rofi             | A rip of nmcli_dmenu | [Link](https://github.com/drPytho/nmcli_rofi) |
