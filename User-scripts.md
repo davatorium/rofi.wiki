@@ -29,6 +29,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-mpc               | Fast graphical Rofi-Interface for contolling MPD | [Link](https://github.com/Marco98/rofi-mpc) |
 | rofi-mpd               | Interact with the music play daemon | [Link](https://github.com/fikriomar16/rofi-mpd) |
 | rofi-pass              | Handle Simple Password Store | [Link](https://github.com/carnager/rofi-pass) |
+| rofi-pinboard          | Python3 script to search through pinboard bookmarks via rofi and open the URL in your default browser | [Link](https://github.com/mpraeger/rofi-pinboard) |
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
