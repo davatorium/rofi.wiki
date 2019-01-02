@@ -14,7 +14,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | buku_run               | Frontend for buku bookmarks manager | [Link](https://github.com/carnager/buku_run) |
 | clerk                  | mpd client | [Link](https://github.com/carnager/clerk) |
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
-| Emoji-Picker           | A simple emoji picker | [Link](https://github.com/fdw/rofimoji) |
+| rofimoji               | A simple emoji picker | [Link](https://github.com/fdw/rofimoji) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
 | Kaomoji Rofi           | A simple kaomoji picker | [Link](https://gitlab.com/ceda_ei/kaomoji-rofi) |
