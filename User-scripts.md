@@ -14,7 +14,6 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | buku_run               | Frontend for buku bookmarks manager | [Link](https://github.com/carnager/buku_run) |
 | clerk                  | mpd client | [Link](https://github.com/carnager/clerk) |
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
-| rofimoji               | A simple emoji picker | [Link](https://github.com/fdw/rofimoji) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
 | Kaomoji Rofi           | A simple kaomoji picker | [Link](https://gitlab.com/ceda_ei/kaomoji-rofi) |
@@ -26,6 +25,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
 | rofi-lpass             | Copy passwords from your Lastpass vault | [Link](https://github.com/Mange/rofi-lpass) |
+| rofimoji               | A simple emoji picker | [Link](https://github.com/fdw/rofimoji) |
 | rofi-mpc               | Fast graphical Rofi-Interface for contolling MPD | [Link](https://github.com/Marco98/rofi-mpc) |
 | rofi-mpd               | Interact with the music play daemon | [Link](https://github.com/fikriomar16/rofi-mpd) |
 | rofi-pass              | Handle Simple Password Store | [Link](https://github.com/carnager/rofi-pass) |
