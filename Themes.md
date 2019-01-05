@@ -60,4 +60,4 @@ Usually these syntax highlighting indicators are put at the beginning of the fil
 
 Vim: `/* vim:ft=css`
 
-Emacs: `/* -*- mode: css; -*- */`
+Emacs: `-*- mode: css; -*-`
