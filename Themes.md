@@ -55,7 +55,7 @@ configuration {
 
 ## How to enable `.rasi` syntax highlighting
 
-Add the following to the buttom of your `.rasi` file.
+Add the following to the top of your `.rasi` file.
 
 Vim: `/* vim:ft=css`
 
