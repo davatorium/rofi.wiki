@@ -55,9 +55,15 @@ configuration {
 
 ## How to enable `.rasi` syntax highlighting
 
-Add the following to the bottom of your `.rasi` file.
+### Vim:
+
+Add the following to the _bottom_ of your `.rasi` file.
 Usually these syntax highlighting indicators are put at the beginning of the file, but rofi will fail to load the theme if it's not at the bottom of the file.
 
-Vim: `/* vim:ft=css`
+ `/* vim:ft=css`
 
-Emacs: `/*-*- mode: css; -*-*/`  This one can go at the top of the file if you want. Doesn't cause issues with rofi.
+### Emacs: 
+
+This should go at the _beginning_ of the file.
+
+`/*-*- mode: css; -*-*/`  
