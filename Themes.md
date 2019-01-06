@@ -60,4 +60,4 @@ Usually these syntax highlighting indicators are put at the beginning of the fil
 
 Vim: `/* vim:ft=css`
 
-Emacs: `-*- mode: css; -*-`
+Emacs: `/*-*- mode: css; -*-*/`  This one can go at the top of the file if you want. Doesn't cause issues with rofi.
