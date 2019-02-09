@@ -33,8 +33,8 @@ case "${selection}" in
     notify-send "run_rofi.sh" "one";;
   "two")
     notify-send "run_rofi.sh" "two";;
-  "two")
-    notify-send "run_rofi.sh" "two";;
+  "three")
+    notify-send "run_rofi.sh" "three";;
 esac
 ```
 
