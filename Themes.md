@@ -12,6 +12,44 @@ rofi -dump-config > ~/.config/rofi/config.rasi
 
 This creates a file called `config.rasi` in the `~/.config/rofi/` folder. You can modify this file to set configuration settings and modify themes. `config.rasi` is the file rofi looks to by default.
 
+## Editing Themes + Live Reload
+
+It is possible to live reload rofi as you edit and save your the theme you're working on.
+
+### Dependencies
+- [Entr](http://eradman.com/entrproject/)
+
+Take the following script called `run_rofi.sh`:
+
+```
+#!/usr/bin/env bash
+options="one
+two
+three"
+theme=${1:-$HOME/.config/rofi/config.rasi}
+selection=$(echo -e "${options}" | rofi -dmenu -config $theme)
+case "${selection}" in
+  "one")
+    notify-send "run_rofi.sh" "one";;
+  "two")
+    notify-send "run_rofi.sh" "two";;
+  "two")
+    notify-send "run_rofi.sh" "two";;
+esac
+```
+
+You can run the following:
+
+```
+cd ~/.config/rofi
+ls | entr -r $HOME/.config/rofi/run_rofi.sh
+```
+Which  effectively re-runs `run_rofi.sh` whenever a file in `~/.config/rofi` is modified.
+
+You will notice that this places rofi in the foreground whenever you save a file, forcing you to press Escape to close it to get back to your editor. An alternative is to pass the `-normal-window` flag to rofi, which in this case is called in `run_rofi.sh`. This will place rofi in a normal window. It still steals focus from your editor, but you can alt+tab back to your editor, or if you use a tiling window manager, move focus to the adjacent window (your editor) via your normal key commands (for me, in i3, it is `$mod+j`). This will leave rofi open and may be preferable. 
+
+If anyone finds out a way to run rofi without it taking cursor focus, please document it here!
+
 ## Overriding Default Theme `~/.config/rofi/config.rasi`
 
 If you have your own custom theme other than what's defined in `config.rasi` you can use the `-theme {name}` flag when running rofi. The {name} handed to the themes folder is the name of the `.rasi` file in `~/.config/rofi/` that you want to use instead.
