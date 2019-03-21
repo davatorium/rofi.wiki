@@ -9,6 +9,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 
 | Script name            | Description | Link |
 | ---------------------- | ----------- | ---- |
+| Bitwarden-rofi         | Wrapper for Bitwarden | [Link](https://github.com/mattydebie/bitwarden-rofi) |
 | Bookmarks              | Minimal bookmark manager | [Link](https://github.com/joajfreitas/bookmarks) |
 | books-search.sh        | Search your book collection | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | buku_run               | Frontend for buku bookmarks manager | [Link](https://github.com/carnager/buku_run) |
