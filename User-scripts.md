@@ -32,6 +32,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-pass              | Handle Simple Password Store | [Link](https://github.com/carnager/rofi-pass) |
 | rofi-pinboard          | Python3 script to search through pinboard bookmarks via rofi and open the URL in your default browser | [Link](https://github.com/mpraeger/rofi-pinboard) |
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
+| swytch                | Window switcher for Sway WM | [Link](https://github.com/wilecoyote2015/Swytch) |
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | rofi-wal-theme-switcher          | Script for choosing background images for theme generation with [pywal](https://github.com/dylanaraps/pywal) | [Link](https://github.com/ilsenatorov/useful-scripts/blob/master/rofi-wal-theme-switcher.sh) |
