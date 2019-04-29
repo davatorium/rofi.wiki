@@ -14,4 +14,4 @@
 
 * Setup keybinding for **rofi** in unity.
 
-Go to Control panel, keyboard then shortcuts. Then on the left select custom shortcuts. Click the `+` button and enter name + command you want to run (f.e. `rofi -show run`). Click apply. Now by double clicking disable and hitting the desired key combo you can assign a keybinding.
+   Go to Control panel, keyboard then shortcuts. Then on the left select custom shortcuts. Click the `+` button and enter name + command you want to run (f.e. `rofi -show run`). Click apply. Now by double clicking disable and hitting the desired key combo you can assign a keybinding.
