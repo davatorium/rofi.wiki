@@ -14,6 +14,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | books-search.sh        | Search your book collection | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | buku_run               | Frontend for buku bookmarks manager | [Link](https://github.com/carnager/buku_run) |
 | clerk                  | mpd client | [Link](https://github.com/carnager/clerk) |
+| dmenu-hotkeys          | View for your hotkeys in rofi/dmenu style | [Link](https://github.com/maledorak/dmenu-hotkeys) |
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
