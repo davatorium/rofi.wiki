@@ -79,7 +79,7 @@ Icon themes must be located in `~/.local/share/icons/` or `~/.icons/`. Also `-dr
 Set icons via rofi commands:
 
 ```
-rofi -show drun -show-icons -drun-icon-theme MY_ICON_THEME
+rofi -show drun -show-icons -icon-theme MY_ICON_THEME
 ```
 
 Set icons via .rasi:
@@ -87,7 +87,7 @@ Set icons via .rasi:
 ```
 configuration {
     show-icons: true;
-    drun-icon-theme: "MY_ICON_THEME";
+    icon-theme: "MY_ICON_THEME";
 }
 ```
 
