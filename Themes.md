@@ -100,6 +100,12 @@ Usually these syntax highlighting indicators are put at the beginning of the fil
 
  `/* vim:ft=css`
 
+Or in your vimrc:
+
+```
+au BufNewFile,BufRead /*.rasi setf css
+```
+
 ### Emacs: 
 
 This should go at the _beginning_ of the file.
