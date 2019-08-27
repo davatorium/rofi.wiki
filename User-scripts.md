@@ -17,11 +17,15 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | dmenu-hotkeys          | View for your hotkeys in rofi/dmenu style | [Link](https://github.com/maledorak/dmenu-hotkeys) |
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
+| i3layoutmenu           | Change the current layout of [i3wm](https://github.com/i3/i3) | [Link](https://gitlab.com/vahnrr/rofi-menus#i3-layout-menu) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
 | Kaomoji Rofi           | A simple kaomoji picker | [Link](https://gitlab.com/ceda_ei/kaomoji-rofi) |
 | menu-calc              | A calculator | [Link](https://github.com/sumnerevans/menu-calc) |
 | monitor_layout.sh      | Switch monitor layout | [Link](https://github.com/carnager/rofi-scripts) |
+| mpdmenu                | Control mpd| [Link](https://gitlab.com/vahnrr/rofi-menus#mpd-menu) |
 | nmcli_rofi             | A rip of nmcli_dmenu | [Link](https://github.com/drPytho/nmcli_rofi) |
+| nmvpnmenu              | Manage your active VPN connection | [Link](https://gitlab.com/vahnrr/rofi-menus#network-manager-vpn-menu) |
+| powermenu              | A classic power menu | [Link](https://gitlab.com/vahnrr/rofi-menus#power-menu) |
 | rofi-blezz             | A plugin for rofi that emulates [blezz](https://github.com/Blezzing/blezz) behaviour | [Link](https://gitcrate.org/qtools/rofi-blezz) |
 | rofi-calc              | an interface to qalc calculator | [Link](https://github.com/svenstaro/rofi-calc) |
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
@@ -35,6 +39,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-pinboard          | Python3 script to search through pinboard bookmarks via rofi and open the URL in your default browser | [Link](https://github.com/mpraeger/rofi-pinboard) |
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
 | rofi-virtualbox        | manage virtualbox machines with rofi | [Link](https://gist.github.com/notpushkin/edc7760e664cb2bc04520de01aa98fcf) |
+| scrotmenu              | Take screenshots using [scrot](https://github.com/dreamer/scrot) | [Link](https://gitlab.com/vahnrr/rofi-menus#screenshot-menu) |
 | swytch                 | Window switcher for Sway WM | [Link](https://github.com/wilecoyote2015/Swytch) |
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
