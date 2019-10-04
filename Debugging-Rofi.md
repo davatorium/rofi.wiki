@@ -77,4 +77,4 @@ At creation of this page the following debug domains exists:
 
 > TODO: Change naming dialogs to mode.
 
-Example: ```G_MESSAGES_DEBUG=Dialogs.DRun rofi -show run``` To get specific output from the Desktop file run dialog.
+Example: ```G_MESSAGES_DEBUG=Dialogs.DRun rofi -show drun``` To get specific output from the Desktop file run dialog.
