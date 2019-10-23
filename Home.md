@@ -1,5 +1,9 @@
 # Welcome to the rofi wiki!
 
+**This wiki is currently unmaintained and information might be outdated.**
+
+***
+
 
 # Documentation
 * [Themes](themes)
