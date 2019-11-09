@@ -12,11 +12,8 @@ If you start `rofi -modi yourscript:yourscript.sh` -show yourscript, this happen
 You can already let `rofi` call your script with parameters, by starting it like this: `rofi -modi yourscript:"yourscript.sh first_parameter second_parameter".
 They will also be included in the last call with the user's choice.
 
-## Custom keybindings
-It is not possible to have custom keybindings in script mode. (@DaveDavenport: Correct?)
+## Customization
+To enable pango markup, have your script print `\x00markup-rows\x1ftrue\n` to `stdout` before it writes the choices.
+Similarly, you can change the prompt and the message, as well as the "urgent" and "active" flag.
 
-## Multi-selection
-Also, multi-selection seems not to be possible in script mode. (@DaveDavenport: Correct?)
-
-## Pango markup
-To enable markup, have your script print `\x00markup-rows\x1ftrue\n` to `stdout` before it writes the choices.
+However, custom keybindings and multi-selection are not possible as a mode.
