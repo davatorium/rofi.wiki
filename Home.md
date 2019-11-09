@@ -19,6 +19,7 @@
 # Others
 * [User scripts](User-scripts)
 * [dmenu Specs](dmenu_specs)
+* [mode Specs](mode-Specs)
 
 # F.A.Q.
 This has been moved to [F.A.Q.](Frequently-Asked-Questions) page.
