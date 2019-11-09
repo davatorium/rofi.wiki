@@ -17,3 +17,6 @@ It is not possible to have custom keybindings in script mode. (@DaveDavenport: C
 
 ## Multi-selection
 Also, multi-selection seems not to be possible in script mode. (@DaveDavenport: Correct?)
+
+## Pango markup
+To enable markup, have your script print `\x00markup-rows\x1ftrue\n` to `stdout` before it writes the choices.
