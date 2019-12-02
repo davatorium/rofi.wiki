@@ -13,24 +13,33 @@ To further improve script mode, support for passing properties exists.
 You can now set the prompt, a message or use markup and active/urgent colors from the script itself.
 
 E.g. to set the prompt from a bash mode script:
-
+```
 echo -en "\x00prompt\x1ftesting\n"
-
+```
 Or to mark the first 4 rows urgent and add a message:
-
+```
 echo -en "\x00urgent\x1f0-3\n"
 echo -en "\0message\x1fSpecial <b>bold</b> message\n"
+```
 
 The urgent and active syntax is identical to the dmenu command-line argument.
 
 The following commands are supported:
 
-*     message
-*     prompt
-*     markup-rows
-*     urgent
-*     active
+* message
+* prompt
+* markup-rows
+* urgent
+* active
 
+
+You can get icon with a row in a similar way:
+
+```bash
+echo -en "aap\0icon\x1ffolder\n"
+```
+
+Currently only 'icon' is supported.
 
 # Advanced configuration
 ## More parameters
