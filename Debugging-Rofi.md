@@ -25,6 +25,17 @@ The output trace is useful when reporting crashes.
 
 ## Timing traces
 
+To get a timing trace, enable the **Timings** debug domain.
+
+```bash
+G_MESSAGES_DEBUG=Timings rofi -show drun
+```
+
+It will show a trace with (useful) timing information at relevant points during the execution.
+This will help debugging when rofi is slow to start.
+
+
+### Timing tracing old versions
 To get timing traces from **rofi**, we can compile it with the `--enable-timings` flag.
 This, when running, will create a `rofi-timings.log` file in the current working directory.
 This log file contains a trace of execution times, for example:
