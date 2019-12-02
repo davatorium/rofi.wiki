@@ -13,11 +13,11 @@ To further improve script mode, support for passing properties exists.
 You can now set the prompt, a message or use markup and active/urgent colors from the script itself.
 
 E.g. to set the prompt from a bash mode script:
-```
+```bash
 echo -en "\x00prompt\x1ftesting\n"
 ```
 Or to mark the first 4 rows urgent and add a message:
-```
+```bash
 echo -en "\x00urgent\x1f0-3\n"
 echo -en "\0message\x1fSpecial <b>bold</b> message\n"
 ```
@@ -45,9 +45,3 @@ Currently only 'icon' is supported.
 ## More parameters
 You can already let `rofi` call your script with parameters, by starting it like this: `rofi -modi yourscript:"yourscript.sh first_parameter second_parameter".
 They will also be included in the last call with the user's choice.
-
-## Customization
-To enable pango markup, have your script print `\x00markup-rows\x1ftrue\n` to `stdout` before it writes the choices.
-Similarly, you can change the prompt and the message, as well as the "urgent" and "active" flag.
-
-However, custom keybindings and multi-selection are not possible as a mode.
