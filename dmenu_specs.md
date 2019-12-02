@@ -24,6 +24,20 @@ echo -e "foo\nbar" | rofi -dmenu -format i:s
 1:bar
 ```
 
+#### Icons
+
+You can get icon with a row by passing extra information in the line like:
+```bash
+echo -en "aap\0icon\x1ffolder\n"
+```
+Here:
+* `\0` indicates end of entry.
+* `\x1f` is the field separator.
+* `\n` is the entry separator.
+
+
+Currently only 'icon' is supported.
+
 #### Proposed extended features:
 * allow to separate input into a visible output and a hidden string, which matches output.
 * allow to output all filtered results to stdout
