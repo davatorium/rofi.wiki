@@ -35,7 +35,7 @@ It will show a trace with (useful) timing information at relevant points during 
 This will help debugging when rofi is slow to start.
 
 
-### Timing tracing old versions
+### Timing tracing old versions ( < 1.5.4)
 To get timing traces from **rofi**, we can compile it with the `--enable-timings` flag.
 This, when running, will create a `rofi-timings.log` file in the current working directory.
 This log file contains a trace of execution times, for example:
@@ -85,6 +85,10 @@ At creation of this page the following debug domains exists:
  * **Dialogs.DMenu**: The dmenu dialog.
  * **Dialogs.Run**:   The run dialog.
  * **Dialogs.DRun**:  The desktop file run dialog.
+ * **Timings**: Get timing output.
+ * **Theme**: Theme engine debug output. (warning lots of output).
+ * **Helpers.IconFetcher**: Information about icon lookup.
+
 
 > TODO: Change naming dialogs to mode.
 
