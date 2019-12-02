@@ -12,6 +12,12 @@ If you start `rofi -modi yourscript:yourscript.sh` -show yourscript, this happen
 To further improve script mode, support for passing properties exists.
 You can now set the prompt, a message or use markup and active/urgent colors from the script itself.
 
+It uses the following *special* ASCII values:
+* `\0` indicates end of entry.
+* `\x1f` is the field separator.
+* `\n` is the entry separator.
+
+
 E.g. to set the prompt from a bash mode script:
 ```bash
 echo -en "\x00prompt\x1ftesting\n"
