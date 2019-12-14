@@ -41,6 +41,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-spotify           | Wrapper for spotify | [Link](https://github.com/M3NIX/rofi-spotify) |
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
 | rofi-virtualbox        | manage virtualbox machines with rofi | [Link](https://gist.github.com/notpushkin/edc7760e664cb2bc04520de01aa98fcf) |
+|rofitr                  | Translate text using rofi. | [Link](https://github.com/yusufaktepe/rofitr)|
 | scrotmenu              | Take screenshots using [scrot](https://github.com/dreamer/scrot) | [Link](https://gitlab.com/vahnrr/rofi-menus#screenshot-menu) |
 | swytch                 | Window switcher for Sway WM | [Link](https://github.com/wilecoyote2015/Swytch) |
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
