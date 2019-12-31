@@ -1,7 +1,7 @@
 Apart from [dmenu mode](https://github.com/davatorium/rofi/wiki/dmenu_specs), rofi can be told to call a custom script.
 
 # Basic flow
-If you start `rofi -modi yourscript:yourscript.sh` -show yourscript, this happens:
+If you start `rofi -modi yourscript:yourscript.sh -show yourscript`, this happens:
 1. Rofi calls `yourscript.sh` without parameters.
 2. Your script needs to write its choices to `stdout`, separated by line breaks (`\n`).
 3. Rofi shows these entries and allows the user to choose one.
