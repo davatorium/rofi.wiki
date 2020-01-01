@@ -117,9 +117,7 @@ For example:
 
 ### Number
 
-* Format: `[-+]?[:digit:]+`       
-                                  
-An integer may contain any number.
+An integer may contain any full number.
                                   
 For example:                     
                                   
