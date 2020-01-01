@@ -1,5 +1,3 @@
-### The information about configuring **ROFI** on the ArchLinux [wiki](https://wiki.archlinux.org/index.php/Rofi) is wrong. Please do not follow their setup, it will result in a broken configuration.
-
 NOTE: This page does not describe all of **ROFI**'s configuration options, just the most common usecase.
 
 
@@ -156,5 +154,17 @@ The entry in the list single ASCII words.
 ```css
  combi-modi: [window,drun];
 ```
+
+
+# Get a list of all possible options
+
+There are 2 ways to get a list of all options:
+
+1. Dump the configuration file explained above. (`rofi -dump-config`)
+2. Look at output of `rofi -h`.
+
+To see what values an option support check the manpage, it describes most of them.
+
+NOTE: not all options might be in the manpage, as options can be added at run-time. (f.e. by plugins).
 
 
