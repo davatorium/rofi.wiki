@@ -177,7 +177,7 @@ configuration {
 }
 @import "myConfig"
 @theme "MyTheme"
-}
+
 ```
 
 Rofi will first parse the config block in `~/.config/rofi/config.rasi`, then parse `~/.config/rofi/myConfig.rasi` and then load the theme `myTheme`.
