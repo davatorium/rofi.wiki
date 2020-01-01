@@ -6,7 +6,7 @@
 
 
 # Documentation
-* [Configuration](Configuring Rofi)
+* [Configuration](Configuring-Rofi)
 * [Themes](themes)
 * [Manpage](rofi-manpage)
 * [Debugging](Debugging-Rofi)
