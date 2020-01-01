@@ -168,3 +168,18 @@ To see what values an option support check the manpage, it describes most of the
 NOTE: not all options might be in the manpage, as options can be added at run-time. (f.e. by plugins).
 
 
+# Splitting configuration over multiple files
+
+It is possible to split configuration over multiple files using imports. For example in `~/.config/rofi/config.rasi`
+
+```css
+configuration {
+}
+@import "myConfig"
+@theme "MyTheme"
+}
+```
+
+Rofi will first parse the config block in `~/.config/rofi/config.rasi`, then parse `~/.config/rofi/myConfig.rasi` and then load the theme `myTheme`.
+
+Imports can be nested.
