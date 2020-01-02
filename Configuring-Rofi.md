@@ -1,5 +1,14 @@
 NOTE: This page does not describe all of **ROFI**'s configuration options, just the most common usecase.
 
+# Upgrade from old configuration format to new
+
+In release after '2 Jan 2020' you can convert to the new configuration format by using the following command:
+
+```bash 
+rofi -upgrade-config
+```
+
+This will create `~/.config/rofi/config.rasi` (or the default location for your system) with the previously configured options.
 
 # Where does the configuration live
 
