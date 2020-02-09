@@ -20,6 +20,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | i3layoutmenu           | Change the current layout of [i3wm](https://github.com/i3/i3) | [Link](https://gitlab.com/vahnrr/rofi-menus#i3-layout-menu) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
 | Kaomoji Rofi           | A simple kaomoji picker | [Link](https://gitlab.com/ceda_ei/kaomoji-rofi) |
+| Kappa Launcher         | Twitch launcher using rofi | [Link](https://github.com/jp1995/kappa-launcher/) |
 | menu-calc              | A calculator | [Link](https://github.com/sumnerevans/menu-calc) |
 | monitor_layout.sh      | Switch monitor layout | [Link](https://github.com/carnager/rofi-scripts) |
 | mpdmenu                | Control mpd| [Link](https://gitlab.com/vahnrr/rofi-menus#mpd-menu) |
