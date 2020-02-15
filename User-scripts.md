@@ -34,7 +34,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-gister            | Gist search and copy interface | [Link](https://github.com/hwangeug/rofi-gister) |
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
 | rofi-lpass             | Copy passwords from your Lastpass vault | [Link](https://github.com/Mange/rofi-lpass) |
-| rofimoji               | A simple emoji picker | [Link](https://github.com/fdw/rofimoji) |
+| rofimoji               | Emoji and character picker | [Link](https://github.com/fdw/rofimoji) |
 | rofi-modi-snippets     | A modi with snippets | [Link](https://github.com/raphaelfournier/rofi-modi-snippets) |
 | rofi-mpc               | Fast graphical Rofi-Interface for contolling MPD | [Link](https://github.com/Marco98/rofi-mpc) |
 | rofi-mpd               | Interact with the music play daemon | [Link](https://github.com/fikriomar16/rofi-mpd) |
