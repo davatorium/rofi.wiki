@@ -6,7 +6,6 @@
 * [Using rofi with compton](Using-rofi-with-compton)
 * [Wayland support?](Wayland)
 * [Can't tab backwards with Shift+Tab](../issues/594)
-* [Edit Rofi Command History](https://github.com/davatorium/rofi/wiki/Edit-Rofi-Command-History)
 * Use **rofi** to get arbitrary user input
 `bla=$(rofi -dmenu -input /dev/null -p "Enter Text > ")`
 * **rofi** gives the following message: `Mode keys not enabled. Please add it to the list of enabled modi: combi,drun`
