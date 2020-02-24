@@ -7,6 +7,8 @@ This history is used to determine the order in which commands are displayed.
 
 On most systems the full path will be `~/.cache/rofi-3.runcache`
 
+Note that these files are generated and should not be edited. The format can change at any time.
+
 ## Reset History
 `rm ~/.cache/rofi-3.runcache`
 
