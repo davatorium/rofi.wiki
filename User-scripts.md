@@ -32,6 +32,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-calc              | an interface to qalc calculator | [Link](https://github.com/svenstaro/rofi-calc) |
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | rofi-gister            | Gist search and copy interface | [Link](https://github.com/hwangeug/rofi-gister) |
+| rofi-keepass           | A rofi frontend to quickly access entries in your keepass file  | [Link](https://github.com/M3NIX/rofi-keepass) |
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
 | rofi-lpass             | Copy passwords from your Lastpass vault | [Link](https://github.com/Mange/rofi-lpass) |
 | rofimoji               | Emoji and character picker | [Link](https://github.com/fdw/rofimoji) |
