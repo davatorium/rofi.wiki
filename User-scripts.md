@@ -1,3 +1,4 @@
+
 Have you made a script? Add it to this page in alphabetical order, together with a very short description and a link to where one can read more and download it.
 
 
@@ -53,3 +54,4 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | rofi-wal-theme-switcher          | Script for choosing background images for theme generation with [pywal](https://github.com/dylanaraps/pywal) | [Link](https://github.com/ilsenatorov/useful-scripts/blob/master/rofi-wal-theme-switcher.sh) |
 | rofi-calculator        | Simple command-line calculator built on bc | [Link](https://github.com/michix/rofi/blob/next/Examples/rofi-calculator.sh) |
+| udiskie-dmenu          | Manage removable devices (mount/umount) | [Link](https://github.com/fogine/udiskie-dmenu) |
