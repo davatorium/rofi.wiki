@@ -18,7 +18,7 @@ If you see that in rofi’s output, here are the possible reasons and their solu
 If you built libxkbcommon yourself, you will have to rebuild it but with `./configure --with-x-locale-root=/usr/share/X11/locale --with-xkb-config-root=/usr/share/X11/xkb` (or whatever correct prefix your system uses).
 If you used a custom repository, please contact the owner so they fixes their package.
 
-### Use use an unknown locale
+### You use an unknown locale
 Just check for the best locale in `/usr/share/X11/locale/compose.dir`, then use it.
 
 ### You use an unknown alias
