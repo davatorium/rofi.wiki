@@ -33,6 +33,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-calc              | an interface to qalc calculator | [Link](https://github.com/svenstaro/rofi-calc) |
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | rofi-gister            | Gist search and copy interface | [Link](https://github.com/hwangeug/rofi-gister) |
+| rofi-google            | Interactive Google search (search as you type) | [Link](https://github.com/fogine/rofi-google) |
 | rofi-keepass           | A rofi frontend to quickly access entries in your keepass file  | [Link](https://github.com/M3NIX/rofi-keepass) |
 | rofi-keepassxc         | Frontend in rofi for keepassxc. Faster than rofi-keepass and have some features more. | [Link](https://github.com/samedamci/rofi-keepassxc)
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
