@@ -15,6 +15,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | books-search.sh        | Search your book collection | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | buku_run               | Frontend for buku bookmarks manager | [Link](https://github.com/carnager/buku_run) |
 | clerk                  | mpd client | [Link](https://github.com/carnager/clerk) |
+| dict.sh                | Select a word and get its definition in rofi |[Link](https://gist.github.com/Amooti73/9dac66ffee26f93baf211ab8c05949cd) |      
 | dmenu-hotkeys          | View for your hotkeys in rofi/dmenu style | [Link](https://github.com/maledorak/dmenu-hotkeys) |
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
@@ -58,3 +59,4 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-wal-theme-switcher          | Script for choosing background images for theme generation with [pywal](https://github.com/dylanaraps/pywal) | [Link](https://github.com/ilsenatorov/useful-scripts/blob/master/rofi-wal-theme-switcher.sh) |
 | rofi-calculator        | Simple command-line calculator built on bc | [Link](https://github.com/michix/rofi/blob/next/Examples/rofi-calculator.sh) |
 | udiskie-dmenu          | Manage removable devices (mount/umount) | [Link](https://github.com/fogine/udiskie-dmenu) |
+| wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994)
