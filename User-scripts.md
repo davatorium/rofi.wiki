@@ -46,6 +46,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-pass              | Handle Simple Password Store | [Link](https://github.com/carnager/rofi-pass) |
 | rofi-pinboard          | Python3 script to search through pinboard bookmarks via rofi and open the URL in your default browser | [Link](https://github.com/mpraeger/rofi-pinboard) |
 | rofi-power-menu        | Configurable power menu mode | [Link](https://github.com/jluttine/rofi-power-menu)
+| rofi-script-to-dmenu   | Run rofi scripts with dmenu (or in dmenu mode of rofi) | [Link](https://github.com/jluttine/rofi-script-to-dmenu)
 | rofi-spotify           | Wrapper for spotify | [Link](https://github.com/M3NIX/rofi-spotify) |
 | rofi-todo              | Script to manage JSON-style notes in rofi. | [Link](https://github.com/samedamci/rofi-todo)
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
