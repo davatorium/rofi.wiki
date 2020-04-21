@@ -10,6 +10,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 
 | Script name            | Description | Link |
 | ---------------------- | ----------- | ---- |
+| Applets & menus        | Comprehensive collection of themeable applets, menus, launchers and sidebars | [Link](https://github.com/adi1090x/rofi) |
 | Bitwarden-rofi         | Wrapper for Bitwarden | [Link](https://github.com/mattydebie/bitwarden-rofi) |
 | Bookmarks              | Minimal bookmark manager | [Link](https://github.com/joajfreitas/bookmarks) |
 | books-search.sh        | Search your book collection | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
