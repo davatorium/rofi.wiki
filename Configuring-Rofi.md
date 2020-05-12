@@ -8,17 +8,17 @@ In release after '2 Jan 2020' you can convert to the new configuration format by
 rofi -upgrade-config
 ```
 
-This will create `~/.config/rofi/config.rasi` (or the default location for your system) with the previously configured options.
+This will create `~/.config/rofi/config` (or the default location for your system) with the previously configured options.
 
 # Where does the configuration live
 
 Rofi's configurations, custom themes live in `${XDG_CONFIG_HOME}/rofi/`, on most systems this is `~/.config/rofi/`.
 
-The name of the main configuration file is `config.rasi`. (`~/.config/rofi/config.rasi`).
+The name of the main configuration file is `config.rasi`. (`~/.config/rofi/config`).
 
 # Create an empty configuration file
 
-Open `~/.config/rofi/config.rasi` in your favorite text editor and add the following block:
+Open `~/.config/rofi/config` in your favorite text editor and add the following block:
 
 ```css
 configuration {
@@ -32,7 +32,7 @@ You can now set the options in the `configuration` block.
 If you do not want to start from scratch, or want to migrate from older configuration format, you can get tell rofi to dumps it configuration:
 
 ```bash
-rofi -dump-config > ~/.config/rofi/config.rasi
+rofi -dump-config > ~/.config/rofi/config
 ```
 
 This will have all the possible settings and their current value.
@@ -179,7 +179,7 @@ NOTE: not all options might be in the manpage, as options can be added at run-ti
 
 # Splitting configuration over multiple files
 
-It is possible to split configuration over multiple files using imports. For example in `~/.config/rofi/config.rasi`
+It is possible to split configuration over multiple files using imports. For example in `~/.config/rofi/config`
 
 ```css
 configuration {
