@@ -36,7 +36,6 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-epiclauncher      | Very simple wrapper for `legendary` Epic Games Store client. | [Link](https://github.com/samedamci/rofi-epiclauncher)
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | rofi-gister            | Gist search and copy interface | [Link](https://github.com/hwangeug/rofi-gister) |
-| rofi-google            | Interactive Google search (search as you type) | [Link](https://github.com/fogine/rofi-google) |
 | rofi-keepass           | A rofi frontend to quickly access entries in your keepass file  | [Link](https://github.com/M3NIX/rofi-keepass) |
 | rofi-keepassxc         | Frontend in rofi for keepassxc. Faster than rofi-keepass and have some features more. | [Link](https://github.com/samedamci/rofi-keepassxc)
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
@@ -50,6 +49,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-pinboard          | Python3 script to search through pinboard bookmarks via rofi and open the URL in your default browser | [Link](https://github.com/mpraeger/rofi-pinboard) |
 | rofi-power-menu        | Configurable power menu mode | [Link](https://github.com/jluttine/rofi-power-menu)
 | rofi-script-to-dmenu   | Run rofi scripts with dmenu (or in dmenu mode of rofi) | [Link](https://github.com/jluttine/rofi-script-to-dmenu)
+| rofi-search            | Interactive Google search (search as you type) | [Link](https://github.com/fogine/rofi-search) |
 | rofi-spotify           | Wrapper for spotify | [Link](https://github.com/M3NIX/rofi-spotify) |
 | rofi-todo              | Script to manage JSON-style notes in rofi. | [Link](https://github.com/samedamci/rofi-todo)
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
