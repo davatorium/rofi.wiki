@@ -30,6 +30,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | nmcli_rofi             | A rip of nmcli_dmenu | [Link](https://github.com/drPytho/nmcli_rofi) |
 | nmvpnmenu              | Manage your active VPN connection | [Link](https://gitlab.com/vahnrr/rofi-menus#network-manager-vpn-menu) |
 | powermenu              | A classic power menu | [Link](https://gitlab.com/vahnrr/rofi-menus#power-menu) |
+| qlipmon                | Clipboard history manager with dbus interface support| [Link](https://github.com/vcalv/qlipmon) |
 | rofi-blezz             | A plugin for rofi that emulates [blezz](https://github.com/Blezzing/blezz) behaviour | [Link](https://gitcrate.org/qtools/rofi-blezz) |
 | rofi-bluetooth         | A menu for managing bluetooth connections | [Link](https://github.com/ClydeDroid/rofi-bluetooth) |
 | rofi-calc              | an interface to qalc calculator | [Link](https://github.com/svenstaro/rofi-calc) |
