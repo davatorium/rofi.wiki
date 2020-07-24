@@ -3,6 +3,10 @@
 Hopefully, yes.
 “Wayland support” is a quite vague notion, and it is not only to rofi to make all the work.
 
+## Update, July 2020
+
+There's a [pull request available](https://github.com/davatorium/rofi/pull/1139) that allows Rofi to work under Wayland with Sway and some other window managers. If you are are interested, test the pull request and leave your feedback on that ticket. A lot of the remaining content on this page is outdated. 
+
 ## The protocol
 
 For rofi to work on Wayland, we need a way for it to communicate its special behaviour needs. This is done via a specific Wayland protocol.
