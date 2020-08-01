@@ -65,3 +65,4 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-calculator        | Simple command-line calculator built on bc | [Link](https://github.com/michix/rofi/blob/next/Examples/rofi-calculator.sh) |
 | udiskie-dmenu          | Manage removable devices (mount/umount) | [Link](https://github.com/fogine/udiskie-dmenu) |
 | wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994)
+|bolt                    | A launcher wrapper for having a lightning fast Unix workflow |[Link](https://github.com/salman-abedin/bolt) |
