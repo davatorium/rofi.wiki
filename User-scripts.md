@@ -38,6 +38,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-epiclauncher      | Very simple wrapper for `legendary` Epic Games Store client. | [Link](https://github.com/samedamci/rofi-epiclauncher)
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | rofi-gister            | Gist search and copy interface | [Link](https://github.com/hwangeug/rofi-gister) |
+| rofi-json              | Simple shell script that reads a json file and display the items as rofi menu entries. | [Link](https://github.com/luiscrjunior/rofi-json) |
 | rofi-keepass           | A rofi frontend to quickly access entries in your keepass file  | [Link](https://github.com/M3NIX/rofi-keepass) |
 | rofi-keepassxc         | Frontend in rofi for keepassxc. Faster than rofi-keepass and have some features more. | [Link](https://github.com/samedamci/rofi-keepassxc)
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
