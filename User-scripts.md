@@ -49,6 +49,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-mpc               | Fast graphical Rofi-Interface for contolling MPD | [Link](https://github.com/Marco98/rofi-mpc) |
 | rofi-mpd               | Interact with the music play daemon | [Link](https://github.com/fikriomar16/rofi-mpd) |
 | rofi-mpd               | Simple mpd client in rofi | [Link](https://github.com/samedamci/rofi-mpd/)
+| rofi-network-manager   | A manager for network connections using bash, rofi, nmcli and Dunst.    | [Link](https://github.com/P3rf/rofi-network-manager)
 | rofi-pass              | Handle Simple Password Store | [Link](https://github.com/carnager/rofi-pass) |
 | rofi-pinboard          | Python3 script to search through pinboard bookmarks via rofi and open the URL in your default browser | [Link](https://github.com/mpraeger/rofi-pinboard) |
 | rofi-power-menu        | Configurable power menu mode | [Link](https://github.com/jluttine/rofi-power-menu)
