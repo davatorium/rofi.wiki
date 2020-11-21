@@ -34,6 +34,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-blezz             | A plugin for rofi that emulates [blezz](https://github.com/Blezzing/blezz) behaviour | [Link](https://gitcrate.org/qtools/rofi-blezz) |
 | rofi-bluetooth         | A menu for managing bluetooth connections | [Link](https://github.com/ClydeDroid/rofi-bluetooth) |
 | rofi-calc              | an interface to qalc calculator | [Link](https://github.com/svenstaro/rofi-calc) |
+| rofi-clipster          | A rofi frontend for [clipster](https://github.com/mrichar1/clipster) | [Link](https://github.com/fdw/rofi-clipster) |
 | rofi-code              | Use rofi to quickly open Visual Studio Code or Codium workspaces | [Link](https://github.com/Coffelius/rofi-code) |
 | rofi-epiclauncher      | Very simple wrapper for `legendary` Epic Games Store client. | [Link](https://github.com/samedamci/rofi-epiclauncher) |
 | rofi-favorites         | Simple rofi shell script that lists favorites Desktop Apps. | [Link](https://github.com/luiscrjunior/rofi-favorites) |
