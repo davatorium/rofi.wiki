@@ -27,6 +27,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | menu-calc              | A calculator | [Link](https://github.com/sumnerevans/menu-calc) |
 | monitor_layout.sh      | Switch monitor layout | [Link](https://github.com/carnager/rofi-scripts) |
 | mpdmenu                | Control mpd| [Link](https://gitlab.com/vahnrr/rofi-menus#mpd-menu) |
+| naivecalendar          | A calendar with rofi and python3 | [Link](https://framagit.org/Daguhh/naivecalendar)
 | nmcli_rofi             | A rip of nmcli_dmenu | [Link](https://github.com/drPytho/nmcli_rofi) |
 | nmvpnmenu              | Manage your active VPN connection | [Link](https://gitlab.com/vahnrr/rofi-menus#network-manager-vpn-menu) |
 | powermenu              | A classic power menu | [Link](https://gitlab.com/vahnrr/rofi-menus#power-menu) |
@@ -69,6 +70,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | rofi-wal-theme-switcher          | Script for choosing background images for theme generation with [pywal](https://github.com/dylanaraps/pywal) | [Link](https://github.com/ilsenatorov/useful-scripts/blob/master/rofi-wal-theme-switcher.sh) |
 | rofi-calculator        | Simple command-line calculator built on bc | [Link](https://github.com/michix/rofi/blob/next/Examples/rofi-calculator.sh) |
+| RofiTranspose          | A pipe to display a content line by line in rofi. | [Link](https://framagit.org/Daguhh/rofitranspose)
 | udiskie-dmenu          | Manage removable devices (mount/umount) | [Link](https://github.com/fogine/udiskie-dmenu) |
 | wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994)
 |bolt                    | A launcher wrapper for having a lightning fast Unix workflow |[Link](https://github.com/salman-abedin/bolt) |
