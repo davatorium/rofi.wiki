@@ -44,6 +44,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-json              | Simple shell script that reads a json file and display the items as rofi menu entries. | [Link](https://github.com/luiscrjunior/rofi-json) |
 | rofi-keepass           | A rofi frontend to quickly access entries in your keepass file  | [Link](https://github.com/M3NIX/rofi-keepass) |
 | rofi-keepassxc         | Frontend in rofi for keepassxc. Faster than rofi-keepass and have some features more. | [Link](https://github.com/samedamci/rofi-keepassxc)
+| 
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
 | rofi-libvirt           | Manage your libvirt VMs | [Link](https://github.com/raspbeguy/rofi-libvirt) |
 | rofi-lpass             | Copy passwords from your Lastpass vault | [Link](https://github.com/Mange/rofi-lpass) |
@@ -62,7 +63,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-spotify           | Wrapper for spotify | [Link](https://github.com/M3NIX/rofi-spotify) |
 | rofi-todo              | Script to manage JSON-style notes in rofi. | [Link](https://github.com/samedamci/rofi-todo)
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
-| rofi-virtualbox        | manage virtualbox machines with rofi | [Link](https://gist.github.com/notpushkin/edc7760e664cb2bc04520de01aa98fcf) |
+| rofi-virtualbox        | manage virtualbox machines with rofi | [Link](https://gist.github.com/notpushkin/edc7760e664cb2bc04520de01aa98fcf) | rofi-khard             | Access `khard` contacts and view / copy contact details | [Link](https://github.com/gfarrell/rofi-khard) |
 |rofitr                  | Translate text using rofi. | [Link](https://github.com/yusufaktepe/rofitr)|
 | scrotmenu              | Take screenshots using [scrot](https://github.com/dreamer/scrot) | [Link](https://gitlab.com/vahnrr/rofi-menus#screenshot-menu) |
 | slip                   | Take screenshots, gifs, and screencasts and upload them to imgur and gfycat | [Link](https://github.com/Toqozz/slip) |
