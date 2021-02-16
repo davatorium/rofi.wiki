@@ -38,9 +38,12 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-clipster          | A rofi frontend for [clipster](https://github.com/mrichar1/clipster) | [Link](https://github.com/fdw/rofi-clipster) |
 | rofi-code              | Use rofi to quickly open Visual Studio Code or Codium workspaces | [Link](https://github.com/Coffelius/rofi-code) |
 | rofi-epiclauncher      | Very simple wrapper for `legendary` Epic Games Store client. | [Link](https://github.com/samedamci/rofi-epiclauncher) |
+| rofi-file-selector     | Script to quicly find files and choose an application to topen it | [Link](https://gitlab.com/matclab/rofi-file-selector) |
 | rofi-favorites         | Simple rofi shell script that lists favorites Desktop Apps. | [Link](https://github.com/luiscrjunior/rofi-favorites) |
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | rofi-gister            | Gist search and copy interface | [Link](https://github.com/hwangeug/rofi-gister) |
+| rofi-hamster           | Input activity interface for Hamster time tracker | [Link](https://gitlab.com/matclab/rofi-hamster) |
+| rofi-i3-shortcut-help  | Script to search for i3 shortcut (need to add comments to i3 config) | [Link](https://gitlab.com/matclab/rofi-i3-shortcut-help) |
 | rofi-json              | Simple shell script that reads a json file and display the items as rofi menu entries. | [Link](https://github.com/luiscrjunior/rofi-json) |
 | rofi-keepass           | A rofi frontend to quickly access entries in your keepass file  | [Link](https://github.com/M3NIX/rofi-keepass) |
 | rofi-keepassxc         | Frontend in rofi for keepassxc. Faster than rofi-keepass and have some features more. | [Link](https://github.com/samedamci/rofi-keepassxc) |
