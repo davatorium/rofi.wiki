@@ -42,6 +42,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-favorites         | Simple rofi shell script that lists favorites Desktop Apps. | [Link](https://github.com/luiscrjunior/rofi-favorites) |
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | rofi-gister            | Gist search and copy interface | [Link](https://github.com/hwangeug/rofi-gister) |
+| rofi-gpaste            | Rofi frontend for [GPaste](https://github.com/Keruspe/GPaste) clipboard manager | [Link](https://github.com/yusufaktepe/rofi-gpaste) |
 | rofi-hamster           | Input activity interface for Hamster time tracker | [Link](https://gitlab.com/matclab/rofi-hamster) |
 | rofi-i3-shortcut-help  | Script to search for i3 shortcut (need to add comments to i3 config) | [Link](https://gitlab.com/matclab/rofi-i3-shortcut-help) |
 | rofi-json              | Simple shell script that reads a json file and display the items as rofi menu entries. | [Link](https://github.com/luiscrjunior/rofi-json) |
