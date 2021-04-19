@@ -70,6 +70,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-virtualbox        | manage virtualbox machines with rofi | [Link](https://gist.github.com/notpushkin/edc7760e664cb2bc04520de01aa98fcf) | rofi-khard             | Access `khard` contacts and view / copy contact details | [Link](https://github.com/gfarrell/rofi-khard) |
 |rofitr                  | Translate text using rofi. | [Link](https://github.com/yusufaktepe/rofitr)|
 | scrotmenu              | Take screenshots using [scrot](https://github.com/dreamer/scrot) | [Link](https://gitlab.com/vahnrr/rofi-menus#screenshot-menu) |
+|Short-Rofi              | You can show all shortcuts from the running Programm |[Link](https://github.com/AndeAndreas31415/Short-Rofi)|
 | slip                   | Take screenshots, gifs, and screencasts and upload them to imgur and gfycat | [Link](https://github.com/Toqozz/slip) |
 | snag                   | A screenshot and screencast utility specifically designed for the Sway window manager | [Link](https://github.com/b0o/snag) |
 | swytch                 | Window switcher for Sway WM | [Link](https://github.com/wilecoyote2015/Swytch) |
