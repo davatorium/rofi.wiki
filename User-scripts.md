@@ -84,3 +84,4 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994)
 |bolt                    | A launcher wrapper for having a lightning fast Unix workflow |[Link](https://github.com/salman-abedin/bolt) |
 | dmenu_ffmpeg           | Simple launcher for screen recorder and live stream to some website like youtube, twitch, and others |[Link](https://github.com/mnabila/dotfiles/blob/master/scripts/dmenu_ffmpeg) |
+|rofi_notes.py           | Manage notes stored in a text file using Rofi. Bonus: tiny calculator using Python's eval. | [Link](https://gist.github.com/marcbelmont/e715f807a30d96cf74f66006d0e5e4a6) |
