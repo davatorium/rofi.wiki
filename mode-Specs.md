@@ -49,5 +49,5 @@ Currently only 'icon' is supported.
 
 # Advanced configuration
 ## More parameters
-You can already let `rofi` call your script with parameters, by starting it like this: `rofi -modi yourscript:"yourscript.sh first_parameter second_parameter".
+You can already let `rofi` call your script with parameters, by starting it like this: `rofi -modi yourscript:"yourscript.sh first_parameter second_parameter"`.
 They will also be included in the last call with the user's choice.
