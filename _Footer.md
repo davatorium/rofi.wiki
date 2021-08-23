@@ -1,1 +1,1 @@
- From 1.7.0 (this was a bug < 1.7.0) @theme did not properly discarded old themes. This should be fixed.
+ 
