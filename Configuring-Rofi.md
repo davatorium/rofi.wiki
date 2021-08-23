@@ -10,6 +10,8 @@ rofi -upgrade-config
 
 This will create `~/.config/rofi/config.rasi` (or the default location for your system) with the previously configured options.
 
+From 1.7.0 the old configuration format is no longer supported.
+
 # Where does the configuration live
 
 Rofi's configurations, custom themes live in `${XDG_CONFIG_HOME}/rofi/`, on most systems this is `~/.config/rofi/`.
