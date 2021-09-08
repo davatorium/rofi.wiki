@@ -43,20 +43,15 @@ If a value is the default value, the entry will be commented.
 For example:
 ```css
 configuration {               
-/*  modi: "window,run,ssh";*/ 
-/*  width: 50;*/              
-/*  lines: 15;*/              
-/*  columns: 1;*/             
-/*  font: "mono 12";*/        
-/*  bw: 1;*/                  
-/*  location: 0;*/            
-/*  padding: 5;*/             
-/*  yoffset: 0;*/             
-/*  xoffset: 0;*/             
-/*  fixed-num-lines: true;*/  
-    show-icons: true;         
+/*  modi: "window,run,ssh,drun";*/
+/*  font: "mono 12";*/
+/*  location: 0;*/
+/*  yoffset: 0;*/
+/*  xoffset: 0;*/
+/*  fixed-num-lines: true;*/
 ... cut ...
-/*  ml-row-down: "ScrollDown";*/                                                                                        /*  me-select-entry: "MousePrimary";*/                                                                                  
+/*  ml-row-down: "ScrollDown";*/                                                                                        
+/*  me-select-entry: "MousePrimary";*/                                                                                  
 /*  me-accept-entry: "MouseDPrimary";*/                                                                                 
 /*  me-accept-custom: "Control+MouseDPrimary";*/ 
 }
@@ -131,7 +126,7 @@ An integer may contain any full number.
 For example:                     
                                   
 ```                               
-lines: 12;                        
+eh: 2;                        
 ```                               
 
 ### Boolean
