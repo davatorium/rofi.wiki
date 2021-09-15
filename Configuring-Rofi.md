@@ -10,7 +10,7 @@ rofi -upgrade-config
 
 This will create `~/.config/rofi/config.rasi` (or the default location for your system) with the previously configured options.
 
-From 1.7.0 the old configuration format is no longer supported.
+From 1.7.0 the old configuration format is no longer supported and the `-upgrade-config` option is no longer available.
 
 # Where does the configuration live
 
