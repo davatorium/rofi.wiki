@@ -22,6 +22,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | dmenu_ffmpeg           | Simple launcher for screen recorder and live stream to some website like youtube, twitch, and others |[Link](https://github.com/mnabila/dotfiles/blob/master/scripts/dmenu_ffmpeg) |
 | dmenu-hotkeys          | View for your hotkeys in rofi/dmenu style | [Link](https://github.com/maledorak/dmenu-hotkeys) |
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
+| empris                 | Play-Pause media players | [Link](https://github.com/madprops/empris) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | i3layoutmenu           | Change the current layout of [i3wm](https://github.com/i3/i3) | [Link](https://gitlab.com/vahnrr/rofi-menus#i3-layout-menu) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
