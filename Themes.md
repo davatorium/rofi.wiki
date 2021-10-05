@@ -110,4 +110,14 @@ au BufNewFile,BufRead /*.rasi setf css
 
 This should go at the _beginning_ of the file.
 
-`/*-*- mode: css; -*-*/`  
+`/*-*- mode: css; -*-*/`
+
+## Examples
+
+* https://forum.archlabslinux.com/t/show-me-your-rofi/428/8
+
+* https://github.com/Murzchnvok/rofi-collection
+
+* https://github.com/MonsieurBedard/rofi-breeze-theme
+
+* https://github.com/lr-tech/rofi-themes-collection
