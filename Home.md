@@ -7,6 +7,10 @@
 
 ***
 
+# Examples
+* [Small scripts collection](https://github.com/davatorium/rofi-scripts)
+* [User scripts](User-scripts)
+* [Advanced](https://github.com/adi1090x/rofi)
 
 # Documentation
 * [Configuration](Configuring-Rofi)
@@ -16,14 +20,11 @@
 * [Creating an issue](../blob/master/.github/CONTRIBUTING.md)
 * [F.A.Q.](Frequently-Asked-Questions)
 * [FORUM](https://reddit.com/r/qtools/)
+* [dmenu Specs](dmenu_specs)
+* [mode Specs](mode-Specs)
 
 # Developer Information
 * [Creating a Pull request](Creating-a-pull-request)
-
-# Others
-* [User scripts](User-scripts)
-* [dmenu Specs](dmenu_specs)
-* [mode Specs](mode-Specs)
 
 # F.A.Q.
 This has been moved to [F.A.Q.](Frequently-Asked-Questions) page.
