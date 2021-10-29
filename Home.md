@@ -9,7 +9,7 @@
 
 # Examples
 * [Small scripts collection](https://github.com/davatorium/rofi-scripts)
-* [User scripts](User-scripts)
+* [User scripts](User-scripts) (Community maninted)
 * [Advanced](https://github.com/adi1090x/rofi)
 
 # Documentation
