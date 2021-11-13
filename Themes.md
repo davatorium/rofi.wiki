@@ -1,8 +1,31 @@
+| ❗ **This is bried description of the features. See [theme manpages](https://github.com/davatorium/rofi/blob/next/doc/rofi-theme.5.markdown) to see the full documentation.**   |
+| --- |
+
 The official repository for themes can be found [here](https://github.com/DaveDavenport/rofi-themes).
 
 Rofi themes use the `.rasi` file extension. The format is similar to `.css`. You can find documentation on the `.rasi` format [here](https://github.com/davatorium/rofi/blob/next/doc/rofi-theme.5.markdown).
 
 ## Getting Started with themes
+
+To see the default theme, run the following command:
+
+`rofi -no-config -dump-theme`
+
+This can also be used as a base for further customizations
+
+`rofi -no-config -dump-theme > ~/.config/rofi/<your-theme-name>.rasi`
+
+Later on you can modify and use this with 
+
+`rofi -show <modi> -theme <your-theme-name>` 
+
+or adding `@theme <your-theme-name>` to your configuration file.
+
+_if the theme file is in some other directory other than the following, then use the full path when specifying it_:
+
+* `/usr/local/share/rofi/themes`
+* `$HOME/.local/share/rofi/themes`
+* `$HOME/.config/rofi/themes`
 
 Generate a default configuration file
 ```
