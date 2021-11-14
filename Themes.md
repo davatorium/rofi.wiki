@@ -1,4 +1,4 @@
-| ❗ **This is bried description of the features. See [theme manpages](https://github.com/davatorium/rofi/blob/next/doc/rofi-theme.5.markdown) to see the full documentation.**   |
+| ❗ **This is brief description of the features. See [theme manpages](https://github.com/davatorium/rofi/blob/next/doc/rofi-theme.5.markdown) to see the full documentation.**   |
 | --- |
 
 The official repository for themes can be found [here](https://github.com/DaveDavenport/rofi-themes).
@@ -11,7 +11,7 @@ To see the default theme, run the following command:
 
 `rofi -no-config -dump-theme`
 
-This can also be used as a base for further customizations
+This can also be used as a base for further customization
 
 `rofi -no-config -dump-theme > ~/.config/rofi/<your-theme-name>.rasi`
 
