@@ -108,10 +108,12 @@ rofi -show drun -show-icons -icon-theme MY_ICON_THEME
 
 Set icons via .rasi:
 
-```
+```css
 configuration {
-    show-icons: true;
     icon-theme: "MY_ICON_THEME";
+}
+element {
+    children: [ element-icon, element-text ];
 }
 ```
 
