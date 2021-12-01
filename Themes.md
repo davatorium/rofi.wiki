@@ -90,9 +90,10 @@ Reference the theme by name in your `config.rasi`.
 ```
 configuration {
 ...
-theme: "mytheme";
+
 ...
 }
+@theme: "mytheme"
 ```
 
 ## Icons
