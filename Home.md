@@ -14,12 +14,12 @@
 
 # Examples
 * [Small scripts collection](https://github.com/davatorium/rofi-scripts)
-* [User scripts](User-scripts) (Community maninted)
+* [User scripts](User-scripts) (Community maintained)
 * [Advanced](https://github.com/adi1090x/rofi)
 
 # Documentation
 * [Configuration](Configuring-Rofi)
-* [Themes](themes)
+* [Themes](Themes)
 * [Manpage](rofi-manpage)
 * [Debugging](Debugging-Rofi)
 * [Creating an issue](../blob/master/.github/CONTRIBUTING.md)
