@@ -41,7 +41,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-bluetooth         | A menu for managing bluetooth connections | [Link](https://github.com/ClydeDroid/rofi-bluetooth) |
 | rofi-calc              | an interface to qalc calculator | [Link](https://github.com/svenstaro/rofi-calc) |
 | rofi-calculator        | Simple command-line calculator built on bc | [Link](https://github.com/michix/rofi/blob/next/Examples/rofi-calculator.sh) |
-| rofi-clipster          | A rofi frontend for [clipster](https://github.com/mrichar1/clipster) | [Link](https://github.com/fdw/rofi-clipster) |
+| rofi-clipster          | A rofi frontend for the clipboard manager [clipster](https://github.com/mrichar1/clipster) | [Link](https://github.com/fdw/rofi-clipster) |
 | rofi-code              | Use rofi to quickly open Visual Studio Code or Codium workspaces | [Link](https://github.com/Coffelius/rofi-code) |
 | rofi-ddgr              | Run ddgr, duckduckgo search engine, from rofi. | [Link](https://github.com/gmagno/rofi-ddgr) |
 | rofi-epiclauncher      | Very simple wrapper for `legendary` Epic Games Store client. | [Link](https://github.com/samedamci/rofi-epiclauncher) |
