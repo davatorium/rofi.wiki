@@ -58,6 +58,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-keepassxc         | Frontend in rofi for keepassxc. Faster than rofi-keepass and have some features more. | [Link](https://github.com/samedamci/rofi-keepassxc) |
 | rofi-khard             | Access khard contacts and view / copy contact details | [Link](https://github.com/gfarrell/rofi-khard) |
 | Rofi-Ico-Finder        | Find quickly font awesome characters | [Link](https://github.com/brumar/Rofi-Ico-Finder) |
+| rofi-iwd               | Rofi/Wofi (dmenu) interface for iwd for use connecting to network | [Link](https://github.com/bagnaram/wofi-iwd) |
 | rofi-libvirt           | Manage your libvirt VMs | [Link](https://github.com/raspbeguy/rofi-libvirt) |
 | rofi-lpass             | Copy passwords from your Lastpass vault | [Link](https://github.com/Mange/rofi-lpass) |
 | rofimoji               | Emoji and character picker | [Link](https://github.com/fdw/rofimoji) |
