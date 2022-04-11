@@ -21,7 +21,6 @@
 * [Configuration](Configuring-Rofi)
 * [Themes](Themes)
 * [Manpage](rofi-manpage)
-* [Debugging](Debugging-Rofi)
 * [Creating an issue](../blob/master/.github/CONTRIBUTING.md)
 * [F.A.Q.](Frequently-Asked-Questions)
 * [FORUM](https://reddit.com/r/qtools/)
