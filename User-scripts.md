@@ -43,6 +43,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-calculator        | Simple command-line calculator built on bc | [Link](https://github.com/michix/rofi/blob/next/Examples/rofi-calculator.sh) |
 | rofi-clipster          | A rofi frontend for the clipboard manager [clipster](https://github.com/mrichar1/clipster) | [Link](https://github.com/fdw/rofi-clipster) |
 | rofi-code              | Use rofi to quickly open Visual Studio Code or Codium workspaces | [Link](https://github.com/Coffelius/rofi-code) |
+| rofi-control-center    | Search Control Center/System Settings on GNOME based distro using rofi | [Link](https://github.com/bertdida/rofi-control-center) |
 | rofi-ddgr              | Run ddgr, duckduckgo search engine, from rofi. | [Link](https://github.com/gmagno/rofi-ddgr) |
 | rofi-epiclauncher      | Very simple wrapper for `legendary` Epic Games Store client. | [Link](https://github.com/samedamci/rofi-epiclauncher) |
 | rofi-file-selector     | Script to quickly find a file by name and choose an application to open it | [Link](https://gitlab.com/matclab/rofi-file-selector) |
