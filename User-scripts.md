@@ -31,6 +31,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | menu-calc              | A calculator | [Link](https://github.com/sumnerevans/menu-calc) |
 | monitor_layout.sh      | Switch monitor layout | [Link](https://github.com/carnager/rofi-scripts) |
 | mpdmenu                | Control mpd| [Link](https://gitlab.com/vahnrr/rofi-menus#mpd-menu) |
+| mpv-rofi-menu          | Control mpv player | [Link](https://github.com/mpvnet-player/mpv-rofi-menu) |
 | naivecalendar          | A calendar with rofi and python3 | [Link](https://framagit.org/Daguhh/naivecalendar)
 | nbrowser               | an easy way to open links in browsers, mimic the "Open URL with..." dialog on Android | [Link](https://github.com/MyOS-ArchLinux/nbrowser)
 | nmcli_rofi             | A rip of nmcli_dmenu | [Link](https://github.com/drPytho/nmcli_rofi) |
