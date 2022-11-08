@@ -94,3 +94,4 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994) |
 | wireguard-rofi-waybar  | Toggle NetworkManager-WireGuard connections from rofi and display status in Waybar | [Link](https://github.com/HarHarLinks/wireguard-rofi-waybar) |
+| rofi-expressvpn  | Control ExpressVPN from Rofi | [Link](https://github.com/sigfriedCub1990/rofi-expressvpn) |
