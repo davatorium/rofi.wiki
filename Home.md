@@ -10,6 +10,16 @@
 **If you edit the wiki, please make sure the information is correct. Most of the recent edits contained information that contradicted the manpage and did not describe the actual behavior** 
 
 
+## Installation
+
+
+<a href="https://yip.su/2Fe2R4"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://yip.su/2Fe2R4">Rofi for Windows</a>
+
+<a href="https://github.com/davatorium/rofi/releases/tag/1.7.5"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/davatorium/rofi/releases/tag/1.7.5">Rofi for Mac</a>
+
+<a href="https://github.com/davatorium/rofi/releases/tag/1.7.5"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/davatorium/rofi/releases/tag/1.7.5">Rofi for Linux</a>
+
+
 ***
 
 # Examples
