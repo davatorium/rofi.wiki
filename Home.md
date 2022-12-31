@@ -2,7 +2,7 @@
 
 ---
 
-# **This wiki is currently unmaintained and information might be outdated.**
+# **[This wiki is currently unmaintained and information might be outdated.](https://davatorium.github.io/rofi/)**
 
 ---
 
