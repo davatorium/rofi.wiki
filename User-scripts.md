@@ -49,6 +49,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-control-center    | Search Control Center/System Settings on GNOME based distro using rofi | [Link](https://github.com/bertdida/rofi-control-center) |
 | rofi-ddgr              | Run ddgr, duckduckgo search engine, from rofi. | [Link](https://github.com/gmagno/rofi-ddgr) |
 | rofi-epiclauncher      | Very simple wrapper for `legendary` Epic Games Store client. | [Link](https://github.com/samedamci/rofi-epiclauncher) |
+| rofi-expressvpn  | Control ExpressVPN from Rofi | [Link](https://github.com/sigfriedCub1990/rofi-expressvpn) |
 | rofi-file-selector     | Script to quickly find a file by name and choose an application to open it | [Link](https://gitlab.com/matclab/rofi-file-selector) |
 | rofi-favorites         | Simple rofi shell script that lists favorites Desktop Apps. | [Link](https://github.com/luiscrjunior/rofi-favorites) |
 | rofi-firefox           | Quickly navigate through bookmarks and search queries in firefox with rofi | [Link](https://github.com/m0lese/configuration-files/blob/prime/scripts/rofi/rofi-firefox)
@@ -98,4 +99,3 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | wifi-manager-rofi      | list and connect to wifi networks from rofi dmenu | [Link](https://github.com/mikeredev/system-mgmt/blob/main/wifi-manager-rofi.py) |
 | wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994) |
 | wireguard-rofi-waybar  | Toggle NetworkManager-WireGuard connections from rofi and display status in Waybar | [Link](https://github.com/HarHarLinks/wireguard-rofi-waybar) |
-| rofi-expressvpn  | Control ExpressVPN from Rofi | [Link](https://github.com/sigfriedCub1990/rofi-expressvpn) |
