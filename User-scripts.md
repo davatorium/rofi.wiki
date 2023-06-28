@@ -95,7 +95,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
 | udiskie-dmenu          | Manage removable devices (mount/umount) | [Link](https://github.com/fogine/udiskie-dmenu) |
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
-| wifi-manager-rofi      | list and connect to wifi networks from rofi dmenu | [Link] (https://github.com/mikeredev/system-mgmt/blob/main/wifi-manager-rofi.py) |
+| wifi-manager-rofi      | list and connect to wifi networks from rofi dmenu | [Link](https://github.com/mikeredev/system-mgmt/blob/main/wifi-manager-rofi.py) |
 | wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994) |
 | wireguard-rofi-waybar  | Toggle NetworkManager-WireGuard connections from rofi and display status in Waybar | [Link](https://github.com/HarHarLinks/wireguard-rofi-waybar) |
 | rofi-expressvpn  | Control ExpressVPN from Rofi | [Link](https://github.com/sigfriedCub1990/rofi-expressvpn) |
