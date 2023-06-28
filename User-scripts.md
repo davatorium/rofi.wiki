@@ -24,7 +24,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
 | empris                 | Play-Pause media players | [Link](https://github.com/madprops/empris) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
-| gpt-chatbot-rofi       | Query OpenAI chatbot via rofi dmenu | [Link](https://github.com/mikeredev/system-mgmt/blob/main/gpt-chatbot-rofi.py) |
+| gpt-chatbot-rofi       | Query OpenAI chatbot via rofi dmenu | [Link](https://github.com/mikeredev/system-tools/blob/main/gpt-chatbot-rofi.py) |
 | i3layoutmenu           | Change the current layout of [i3wm](https://github.com/i3/i3) | [Link](https://gitlab.com/vahnrr/rofi-menus#i3-layout-menu) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
 | Kaomoji Rofi           | A simple kaomoji picker | [Link](https://gitlab.com/ceda_ei/kaomoji-rofi) |
@@ -88,7 +88,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofitr                 | Translate text using rofi. | [Link](https://github.com/yusufaktepe/rofitr)|
 | RofiTranspose          | A pipe to display a content line by line in rofi. | [Link](https://framagit.org/Daguhh/rofitranspose)
 | scrotmenu              | Take screenshots using [scrot](https://github.com/dreamer/scrot) | [Link](https://gitlab.com/vahnrr/rofi-menus#screenshot-menu) |
-| session-manager-rofi   | Lock/logoff/reboot/etc from rofi dmenu | [Link](https://github.com/mikeredev/system-mgmt/blob/main/session-manager-rofi.py) |
+| session-manager-rofi   | Lock/logoff/reboot/etc from rofi dmenu | [Link](https://github.com/mikeredev/system-tools/blob/main/session-manager-rofi.py) |
 |Short-Rofi              | You can show all shortcuts from the running Programm |[Link](https://github.com/AndeAndreas31415/Short-Rofi)|
 | slip                   | Take screenshots, gifs, and screencasts and upload them to imgur and gfycat | [Link](https://github.com/Toqozz/slip) |
 | snag                   | A screenshot and screencast utility specifically designed for the Sway window manager | [Link](https://github.com/b0o/snag) |
@@ -96,6 +96,6 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
 | udiskie-dmenu          | Manage removable devices (mount/umount) | [Link](https://github.com/fogine/udiskie-dmenu) |
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
-| wifi-manager-rofi      | list and connect to wifi networks from rofi dmenu | [Link](https://github.com/mikeredev/system-mgmt/blob/main/wifi-manager-rofi.py) |
+| wifi-manager-rofi      | list and connect to wifi networks from rofi dmenu | [Link](https://github.com/mikeredev/system-tools/blob/main/wifi-manager-rofi.py) |
 | wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994) |
 | wireguard-rofi-waybar  | Toggle NetworkManager-WireGuard connections from rofi and display status in Waybar | [Link](https://github.com/HarHarLinks/wireguard-rofi-waybar) |
