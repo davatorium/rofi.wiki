@@ -24,6 +24,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
 | empris                 | Play-Pause media players | [Link](https://github.com/madprops/empris) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
+| gpt-chatbot-rofi       | Query OpenAI chatbot via rofi dmenu | [Link](https://github.com/mikeredev/system-mgmt/blob/main/gpt-chatbot-rofi.py) |
 | i3layoutmenu           | Change the current layout of [i3wm](https://github.com/i3/i3) | [Link](https://gitlab.com/vahnrr/rofi-menus#i3-layout-menu) |
 | i3_switch_workspace.sh | Jump to workspace | [Link](https://github.com/carnager/rofi-scripts) |
 | Kaomoji Rofi           | A simple kaomoji picker | [Link](https://gitlab.com/ceda_ei/kaomoji-rofi) |
