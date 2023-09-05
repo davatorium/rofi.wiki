@@ -99,3 +99,4 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | wifi-manager-rofi      | list and connect to wifi networks from rofi dmenu | [Link](https://github.com/mikeredev/system-tools/blob/main/wifi-manager-rofi.py) |
 | wikx.sh                | Select a word or words to look up on wikipedia with wikit and display in rofi | [Link](https://gist.github.com/Amooti73/94dc1efe2fd120d6735cf0a3b21e2994) |
 | wireguard-rofi-waybar  | Toggle NetworkManager-WireGuard connections from rofi and display status in Waybar | [Link](https://github.com/HarHarLinks/wireguard-rofi-waybar) |
+| rofi-firefox-bookmark | Open a firefox bookmark from rofi. | [Link](https://github.com/MusicalArtist12/rofi-firefox-bookmark) |
