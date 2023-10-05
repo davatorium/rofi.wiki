@@ -10,6 +10,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 
 | Script name            | Description | Link |
 | ---------------------- | ----------- | ---- |
+| 2fa-rofi | No more phone! Let Rofi+oathtool put your 2FA TOTP tokens right into your clipboard ready to use on-demand | [Link](https://github.com/paulie-g/2fa-rofi)|
 | Applets & menus        | Comprehensive collection of themeable applets, menus, launchers and sidebars | [Link](https://github.com/adi1090x/rofi) |
 | Bitwarden-rofi         | Wrapper for Bitwarden | [Link](https://github.com/mattydebie/bitwarden-rofi) |
 | bolt                   | A launcher wrapper for having a lightning fast Unix workflow |[Link](https://github.com/salman-abedin/bolt) |
