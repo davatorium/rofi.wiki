@@ -90,7 +90,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | RofiTranspose          | A pipe to display a content line by line in rofi. | [Link](https://framagit.org/Daguhh/rofitranspose)
 | scrotmenu              | Take screenshots using [scrot](https://github.com/dreamer/scrot) | [Link](https://gitlab.com/vahnrr/rofi-menus#screenshot-menu) |
 | session-manager-rofi   | Lock/logoff/reboot/etc from rofi dmenu | [Link](https://github.com/mikeredev/system-tools/blob/main/session-manager-rofi.py) |
-|Short-Rofi              | You can show all shortcuts from the running Programm |[Link](https://github.com/AndeAndreas31415/Short-Rofi)|
+|Short-Rofi              | You can show all shortcuts from the running Programm |[Link](https://codeberg.org/Andranux/Short-Rofi)|
 | slip                   | Take screenshots, gifs, and screencasts and upload them to imgur and gfycat | [Link](https://github.com/Toqozz/slip) |
 | snag                   | A screenshot and screencast utility specifically designed for the Sway window manager | [Link](https://github.com/b0o/snag) |
 | swytch                 | Window switcher for Sway WM | [Link](https://github.com/wilecoyote2015/Swytch) |
