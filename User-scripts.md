@@ -94,6 +94,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | slip                   | Take screenshots, gifs, and screencasts and upload them to imgur and gfycat | [Link](https://github.com/Toqozz/slip) |
 | snag                   | A screenshot and screencast utility specifically designed for the Sway window manager | [Link](https://github.com/b0o/snag) |
 | swytch                 | Window switcher for Sway WM | [Link](https://github.com/wilecoyote2015/Swytch) |
+| SxhkdRofi              | Lets you view your Sxhkd (bspwm) keybindings with Rofi/dmenu | [Link](https://github.com/Discusser/SxhkdRofi)
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
 | udiskie-dmenu          | Manage removable devices (mount/umount) | [Link](https://github.com/fogine/udiskie-dmenu) |
 | web-search.sh          | Search the web by selecting a website and providing a query | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
