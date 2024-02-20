@@ -53,7 +53,6 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-expressvpn  | Control ExpressVPN from Rofi | [Link](https://github.com/sigfriedCub1990/rofi-expressvpn) |
 | rofi-file-selector     | Script to quickly find a file by name and choose an application to open it | [Link](https://gitlab.com/matclab/rofi-file-selector) |
 | rofi-favorites         | Simple rofi shell script that lists favorites Desktop Apps. | [Link](https://github.com/luiscrjunior/rofi-favorites) |
-| rofi-firefox           | Quickly navigate through bookmarks and search queries in firefox with rofi | [Link](https://github.com/m0lese/configuration-files/blob/prime/scripts/rofi/rofi-firefox)
 | rofi-fontawesome       | fontawesome icon list | [Link](https://github.com/wstam88/rofi-fontawesome) |
 | rofi-gister            | Gist search and copy interface | [Link](https://github.com/hwangeug/rofi-gister) |
 | rofi-gpaste            | Rofi frontend for [GPaste](https://github.com/Keruspe/GPaste) clipboard manager | [Link](https://github.com/yusufaktepe/rofi-gpaste) |
