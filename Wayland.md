@@ -5,7 +5,7 @@ Hopefully, yes.
 
 ## Update, July 2020
 
-A [pull request](https://github.com/davatorium/rofi/pull/1139) was opened to allow Rofi to work under Wayland with Sway and some other window managers. If you are are interested, check out the [fork](https://github.com/lbonn/rofi) that was spun off from the PR and send your feedback there.
+A [pull request](https://github.com/davatorium/rofi/pull/1139) was opened to allow rofi to work under Wayland with Sway and some other window managers, this PR was closed and spun off into a separate wayland compatible fork of rofi. If you are are interested, check out the [fork](https://github.com/lbonn/rofi) and send your feedback there.
 
 A lot of the remaining content on this page is outdated. 
 
