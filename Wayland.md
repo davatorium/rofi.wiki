@@ -5,9 +5,9 @@ Hopefully, yes.
 
 ## Update, July 2020
 
-A [pull request](https://github.com/davatorium/rofi/pull/1139) was opened to allow rofi to work under Wayland with Sway and some other window managers, this PR was closed and spun off into a separate wayland compatible fork of rofi. If you are are interested, check out the [fork](https://github.com/lbonn/rofi) and send your feedback there.
+A [pull request](https://github.com/davatorium/rofi/pull/1139) was opened to allow rofi to work under Wayland with Sway and some other window managers, but this PR was closed and spun off into a separate Wayland-compatible fork of rofi. If you are are interested, check out the [fork](https://github.com/lbonn/rofi) and send feedback there.
 
-A lot of the remaining content on this page is outdated. 
+**A lot of the remaining content on this page is outdated.**
 
 ## The protocol
 
@@ -20,7 +20,7 @@ Additionally, we need a protocol to list client surfaces, there is [one for that
 
 rofi supports this protocol in the [`wip/wayland` branch](https://github.com/DaveDavenport/rofi/tree/wip/wayland).
 This version is a rewrite of the backend part. This means features were removed, others got added back, but not everything works for now.
-**_This branch is outdated. A lot of changed happened on rofi since then, and there is no immediate plan to update it._**
+**_This branch is outdated. A lot of changes have happened to rofi since then, and there is no immediate plan to update the branch._**
 
 ## Compositors
 
