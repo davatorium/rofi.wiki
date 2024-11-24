@@ -1,5 +1,5 @@
 # Speed
 
-**Rofi** focuses on speed, use the [timing output](Debugging Rofi#timing-traces) to verify that the startup speed has not suffered.
+**Rofi** focuses on speed, use the [timing output](https://github.com/davatorium/rofi/wiki/Debugging-Rofi) to verify that the startup speed has not suffered.
 
 
