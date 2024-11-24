@@ -1,13 +1,9 @@
-# Welcome to the rofi wiki!
-
----
-
-# **[This wiki is currently unmaintained and information might be outdated.](https://davatorium.github.io/rofi/)**
+**This wiki is currently unmaintained and information might be outdated. Instead, see [this link](https://davatorium.github.io/rofi/) for up-to-date information on Rofi.**
 
 ---
 
 
-**If you edit the wiki, please make sure the information is correct. Most of the recent edits contained information that contradicted the manpage and did not describe the actual behavior** 
+**If you edit the wiki, please make sure the information is correct. Most of the recent edits contained information that contradicted the manpage and did not describe the actual behavior.** 
 
 
 ***
