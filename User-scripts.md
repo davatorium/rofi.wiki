@@ -48,6 +48,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-clipster          | A rofi frontend for the clipboard manager [clipster](https://github.com/mrichar1/clipster) | [Link](https://github.com/fdw/rofi-clipster) |
 | rofi-code              | Use rofi to quickly open Visual Studio Code or Codium workspaces | [Link](https://github.com/Coffelius/rofi-code) |
 | rofi-control-center    | Search Control Center/System Settings on GNOME based distro using rofi | [Link](https://github.com/bertdida/rofi-control-center) |
+| rofi-deepl | Translation using DeepL API | [Link](https://github.com/reyniersbram/rofi-deepl) |
 | rofi-ddc-inputs        | Switch monitor input sources using rofi, using DDC/CI | [Link](https://github.com/grimsteel/rofi-ddc-inputs) |
 | rofi-ddgr              | Run ddgr, duckduckgo search engine, from rofi. | [Link](https://github.com/gmagno/rofi-ddgr) |
 | rofi-epiclauncher      | Very simple wrapper for `legendary` Epic Games Store client. | [Link](https://github.com/samedamci/rofi-epiclauncher) |
