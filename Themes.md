@@ -140,8 +140,6 @@ This should go at the _beginning_ of the file.
 
 ## Examples
 
-* https://forum.archlabslinux.com/t/show-me-your-rofi/428/8
-
 * https://github.com/Murzchnvok/rofi-collection
 
 * https://github.com/MonsieurBedard/rofi-breeze-theme
