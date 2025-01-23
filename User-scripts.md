@@ -95,6 +95,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 |Short-Rofi              | You can show all shortcuts from the running Programm |[Link](https://codeberg.org/Andranux/Short-Rofi)|
 | slip                   | Take screenshots, gifs, and screencasts and upload them to imgur and gfycat | [Link](https://github.com/Toqozz/slip) |
 | snag                   | A screenshot and screencast utility specifically designed for the Sway window manager | [Link](https://github.com/b0o/snag) |
+| sound_swap.sh          | Switch between pulseaudio sinks | [Link](https://gist.github.com/r0xsh/38a83a97e2ece98cb40b9c95d7826185)
 | swytch                 | Window switcher for Sway WM | [Link](https://github.com/wilecoyote2015/Swytch) |
 | SxhkdRofi              | Lets you view your Sxhkd (bspwm) keybindings with Rofi/dmenu | [Link](https://github.com/Discusser/SxhkdRofi)
 | teiler                 | Create screenshots and screencasts and upload to remote server | [Link](https://github.com/carnager/teiler) |
