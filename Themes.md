@@ -93,7 +93,7 @@ configuration {
 
 ...
 }
-@theme: "mytheme"
+@theme "mytheme"
 ```
 
 ## Icons
