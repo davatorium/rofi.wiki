@@ -39,7 +39,8 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | nbrowser               | an easy way to open links in browsers, mimic the "Open URL with..." dialog on Android | [Link](https://github.com/MyOS-ArchLinux/nbrowser)
 | nmcli_rofi             | A rip of nmcli_dmenu | [Link](https://github.com/drPytho/nmcli_rofi) |
 | nmvpnmenu              | Manage your active VPN connection | [Link](https://gitlab.com/vahnrr/rofi-menus#network-manager-vpn-menu) |
-| obsidian-rofi-helper   | A ~30 line Obsidian plugin plus a python script to allow for switching between Obsidian tabs with Rofi | [Link](https://github.com/digitalsignalperson/obsidian-rofi-helper)
+| obsidian-rofi-helper   | A ~30 line Obsidian plugin plus a python script to allow for switching between Obsidian tabs with Rofi | [Link](https://github.com/digitalsignalperson/obsidian-rofi-helper) |
+| obsirofi               | Obsidian vault and files navigator using Rofi. | [Link](https://github.com/natrium404/obsirofi) |
 | powermenu              | A classic power menu | [Link](https://gitlab.com/vahnrr/rofi-menus#power-menu) |
 | qlipmon                | Clipboard history manager with dbus interface support| [Link](https://github.com/vcalv/qlipmon) |
 | rofi-blezz             | A plugin for rofi that emulates [blezz](https://github.com/Blezzing/blezz) behaviour | [Link](https://gitcrate.org/qtools/rofi-blezz) |
