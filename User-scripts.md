@@ -24,6 +24,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | dmenu_ffmpeg           | Simple launcher for screen recorder and live stream to some website like youtube, twitch, and others |[Link](https://github.com/mnabila/dotfiles/blob/master/scripts/dmenu_ffmpeg) |
 | dmenu-hotkeys          | View for your hotkeys in rofi/dmenu style | [Link](https://github.com/maledorak/dmenu-hotkeys) |
 | dofi                   | UI for todo.sh | [Link](https://github.com/carnager/dofi) |
+| drun-web-search        | Search web from drun | [Link](https://github.com/Mr-Aaryan/rofi-drun-search-web) |
 | empris                 | Play-Pause media players | [Link](https://github.com/madprops/empris) |
 | github-repos.sh        | Display all repositories connected with a GitHub user account and clone selected | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | gpt-chatbot-rofi       | Query OpenAI chatbot via rofi dmenu | [Link](https://github.com/mikeredev/system-tools/blob/main/gpt-chatbot-rofi.py) |
