@@ -77,6 +77,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-mpd               | Interact with the music play daemon | [Link](https://github.com/fikriomar16/rofi-mpd) |
 | rofi-mpd               | Simple mpd client in rofi | [Link](https://github.com/samedamci/rofi-mpd/)
 | rofi-network-manager   | A manager for network connections using bash, rofi, nmcli and Dunst.    | [Link](https://github.com/P3rf/rofi-network-manager)
+| rofi-nix | [nix](https://nixos.org/nix)-runs packages without installing them. | [Link](https://sr.ht/~fgaz/rofi-nix/) [Mirror](https://codeberg.org/fgaz/rofi-nix) |
 | rofi_notes.py          | Manage notes stored in a text file using Rofi. Bonus: tiny calculator using Python's eval. | [Link](https://gist.github.com/marcbelmont/e715f807a30d96cf74f66006d0e5e4a6) |
 | rofi-pass              | Handle Simple Password Store | [Link](https://github.com/carnager/rofi-pass) |
 | rofi-pinboard          | Python3 script to search through pinboard bookmarks via rofi and open the URL in your default browser | [Link](https://github.com/mpraeger/rofi-pinboard) |
