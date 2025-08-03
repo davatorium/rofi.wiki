@@ -80,6 +80,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-nix | [nix](https://nixos.org/nix)-runs packages without installing them. | [Link](https://sr.ht/~fgaz/rofi-nix/) [Mirror](https://codeberg.org/fgaz/rofi-nix) |
 | rofi_notes.py          | Manage notes stored in a text file using Rofi. Bonus: tiny calculator using Python's eval. | [Link](https://gist.github.com/marcbelmont/e715f807a30d96cf74f66006d0e5e4a6) |
 | rofi-pass              | Handle Simple Password Store | [Link](https://github.com/carnager/rofi-pass) |
+| rofipass              | Access your pass passwords with rofi | [Link](https://gist.github.com/TheWisker/1209046f7bf46b607943212fc09c3640) |
 | rofi-pinboard          | Python3 script to search through pinboard bookmarks via rofi and open the URL in your default browser | [Link](https://github.com/mpraeger/rofi-pinboard) |
 | rofi-power-menu        | Configurable power menu mode | [Link](https://github.com/jluttine/rofi-power-menu)
 | rofi-rbw               | rofi frontend for the alternative Bitwarden client rbw | [Link](https://github.com/fdw/rofi-rbw)
