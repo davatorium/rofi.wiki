@@ -1,3 +1,6 @@
+| ❗ **The Wiki is currently unmaintained and might contain outdated data** |
+| --- |
+
 # Will rofi ever support Wayland?
 
 Hopefully, yes.
