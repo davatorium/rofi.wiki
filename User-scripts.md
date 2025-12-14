@@ -18,6 +18,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | books-search.sh        | Search your book collection | [Link](https://github.com/miroslavvidovic/rofi-scripts) |
 | buku_run               | Frontend for buku bookmarks manager | [Link](https://github.com/carnager/buku_run) |
 | clerk                  | mpd client | [Link](https://github.com/carnager/clerk) |
+| clipbox-rofi           | Integration with [Clipbox](https://github.com/exynil/clipbox) for clipboard management | [Link](https://github.com/exynil/clipbox-rofi) |
 | cliphist-rofi          | [Cliphist](https://github.com/sentriz/cliphist) integration that shows images and plain text. | [Link](https://github.com/szaffarano/rofi-tools) |
 | dict.sh                | Select a word and get its definition in rofi |[Link](https://gist.github.com/Amooti73/9dac66ffee26f93baf211ab8c05949cd) |      
 | dmenu-emacs-daemon     | Manage your Emacs daemons in rofi/dmenu style | [Link](https://github.com/Cycatz/dmenu-emacs-daemon)|
