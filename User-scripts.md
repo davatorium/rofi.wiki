@@ -91,6 +91,7 @@ All of the scripts on this page are submitted by users. It's up to you to read t
 | rofi-spotify           | Wrapper for spotify | [Link](https://github.com/M3NIX/rofi-spotify) |
 | rofi-switch-browser-tabs | Script to switch browser tabs from rofi. | [Link](https://github.com/nicolas-graves/rofi-switch-browser-tabs)
 | Rofi-Themer            | Select dotfile themes using recursive menus | [Link](https://github.com/IVSOP/Rofi-Themer) |
+| Rofi-tmux-fridge       | Freeze and unfreeze tmux sessions like a fridge for terminal workspaces. | [Link](https://github.com/joao-paulo-santos/rofi-tmux-fridge) |
 | rofi-todo              | Script to manage JSON-style notes in rofi. | [Link](https://github.com/samedamci/rofi-todo)
 | rofi_notes             | Tiny script for managing notes | [Link](https://github.com/hryniuk/rofi-notes) |
 | rofi-virtualbox        | manage virtualbox machines with rofi | [Link](https://gist.github.com/notpushkin/edc7760e664cb2bc04520de01aa98fcf) | rofi-khard             | Access `khard` contacts and view / copy contact details | [Link](https://github.com/gfarrell/rofi-khard) |
